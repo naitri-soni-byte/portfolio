@@ -1,0 +1,3007 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Naitri Soni : Multidisciplinary &amp; Product Designer</title>
+
+  <!-- Strict Two-Font System Only: Baskerville (Headings) & Montserrat (Body / UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Libre Baskerville"', 'Baskerville', 'Georgia', 'serif'],
+            sans: ['"Montserrat"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            babyblue: '#F0F7FD',
+            ink: '#0F172A',
+            muted: '#475569',
+            subtle: '#D4E4F2',
+            indigoAccent: '#5B3CC4',
+            purplePill: '#5B50D6'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* ===================================================================== */
+    /* DESIGN TOKENS: TYPOGRAPHY, SPACING & COLOUR                           */
+    /* ===================================================================== */
+    :root {
+      --font-heading: 'Libre Baskerville', 'Baskerville', Georgia, serif;
+      --font-body: 'Montserrat', system-ui, -apple-system, sans-serif;
+
+      /* Palette */
+      --bg-canvas: #F0F7FD;
+      --color-ink: #0F172A;
+      --color-body: #334155;
+      --color-muted: #64748B;
+      --color-accent: #5B3CC4;
+      --color-hairline: #D4E4F2;
+
+      /* Consistent Spacing Scale (8px base) */
+      --space-1: 8px;
+      --space-2: 16px;
+      --space-3: 24px;
+      --space-4: 32px;
+      --space-6: 48px;
+      --space-8: 64px;
+      --space-12: 96px;
+    }
+
+    /* Plain light baby blue foundation (#F0F7FD) */
+    body {
+      background-color: var(--bg-canvas);
+      position: relative;
+      min-height: 100vh;
+      color: var(--color-ink);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    /* ===================================================================== */
+    /* REUSABLE TYPOGRAPHY SCALE (STRICT 2-FONT SYSTEM)                      */
+    /* ===================================================================== */
+    .type-hero {
+      font-family: var(--font-heading);
+      font-size: clamp(2rem, 4.4vw, 4rem); /* 64px on desktop */
+      line-height: 1.32;
+      letter-spacing: -0.02em;
+      font-weight: 400;
+    }
+
+    .type-page-title {
+      font-family: var(--font-heading);
+      font-size: clamp(2.15rem, 3.8vw, 3.5rem); /* 56px on desktop */
+      line-height: 1.16;
+      letter-spacing: -0.02em;
+      font-weight: 400;
+    }
+
+    .type-case-title {
+      font-family: var(--font-heading);
+      font-size: clamp(1.85rem, 3.2vw, 2.85rem); /* ~46px on desktop */
+      line-height: 1.2;
+      letter-spacing: -0.015em;
+      font-weight: 400;
+    }
+
+    .type-section {
+      font-family: var(--font-heading);
+      font-size: clamp(1.5rem, 2.2vw, 2.125rem); /* 34px on desktop */
+      line-height: 1.26;
+      letter-spacing: -0.01em;
+      font-weight: 400;
+    }
+
+    .type-subheading {
+      font-family: var(--font-body);
+      font-size: clamp(1.125rem, 1.4vw, 1.375rem); /* 22px on desktop */
+      line-height: 1.4;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    .type-body {
+      font-family: var(--font-body);
+      font-size: clamp(0.9375rem, 1vw, 1rem); /* 16px on desktop */
+      line-height: 1.75;
+      color: var(--color-body);
+      font-weight: 400;
+    }
+
+    .type-desc {
+      font-family: var(--font-body);
+      font-size: 0.9375rem; /* 15px */
+      line-height: 1.65;
+      color: var(--color-muted);
+      font-weight: 400;
+    }
+
+    .type-nav {
+      font-family: var(--font-body);
+      font-size: 0.8125rem; /* 13px */
+      line-height: 1.2;
+      letter-spacing: 0.06em;
+      font-weight: 600;
+    }
+
+    .type-btn {
+      font-family: var(--font-body);
+      font-size: 0.8125rem; /* 13px */
+      line-height: 1.2;
+      letter-spacing: 0.06em;
+      font-weight: 600;
+    }
+
+    .type-meta {
+      font-family: var(--font-body);
+      font-size: 0.75rem; /* 12px */
+      line-height: 1.4;
+      letter-spacing: 0.08em;
+      font-weight: 600;
+    }
+
+    /* ===================================================================== */
+    /* APPLE LIQUID GLASS NAVIGATION                                         */
+    /* ===================================================================== */
+    .liquid-glass-nav {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.88) 0%, rgba(240, 247, 253, 0.82) 50%, rgba(224, 242, 254, 0.88) 100%);
+      backdrop-filter: blur(28px) saturate(200%);
+      -webkit-backdrop-filter: blur(28px) saturate(200%);
+      border: 1px solid rgba(255, 255, 255, 0.95);
+      box-shadow:
+        0 14px 32px -8px rgba(30, 58, 138, 0.08),
+        0 4px 12px -3px rgba(30, 58, 138, 0.05),
+        inset 0 1.5px 1.5px 0 rgba(255, 255, 255, 0.95),
+        inset 0 0 0 1px rgba(255, 255, 255, 0.65);
+    }
+
+    .liquid-active-pill {
+      background: #FFFFFF !important;
+      box-shadow: 0 2px 10px -1px rgba(15, 23, 42, 0.10);
+      color: var(--color-ink) !important;
+      font-weight: 700 !important;
+    }
+
+    /* ===================================================================== */
+    /* IMAGE-LED EDITORIAL PROJECT PREVIEW (NO BOX-IN-BOX)                   */
+    /* ===================================================================== */
+    .editorial-project {
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    .editorial-project .media-frame {
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+      border-radius: 0.375rem;
+      background-color: #E2ECF5;
+      transition: box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    /* Subtle slightly rounded corners (6px) across all case study images and visual frames */
+    #project-page-content img,
+    #project-page-content [class*="aspect-"] {
+      border-radius: 0.375rem !important;
+    }
+
+    .editorial-project:hover .media-frame {
+      box-shadow: 0 20px 44px -16px rgba(15, 23, 42, 0.16);
+    }
+
+    .editorial-project .media-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .editorial-project:hover .media-frame img {
+      transform: scale(1.035);
+    }
+
+    /* ===================================================================== */
+    /* SMOOTH ROTATING ROLE ANIMATION                                        */
+    /* ===================================================================== */
+    #role-wrapper {
+      display: inline-flex;
+      align-items: baseline;
+      justify-content: center;
+      vertical-align: baseline;
+      overflow: hidden;
+      transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+      padding-bottom: 0.08em;
+      margin-bottom: -0.08em;
+    }
+
+    #role-text {
+      display: inline-block;
+      white-space: nowrap;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform;
+    }
+
+    /* Accessible Focus States */
+    button:focus-visible,
+    a:focus-visible,
+    [role="button"]:focus-visible {
+      outline: 2px solid var(--color-accent);
+      outline-offset: 4px;
+    }
+
+    /* Hide scrollbars cleanly for horizontal jump nav */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Respect Reduced Motion Preferences */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-blue-100 selection:text-slate-900 overflow-x-hidden">
+
+  <!-- ===================================================================== -->
+  <!-- FLOATING APPLE LIQUID GLASS NAVIGATION (3 ROUTES: HOME, WORK, ABOUT)  -->
+  <!-- ===================================================================== -->
+  <header class="fixed top-0 inset-x-0 z-40 flex justify-center px-3 sm:px-4 pt-3 sm:pt-5 pb-2 pointer-events-none" style="padding-top: max(0.85rem, env(safe-area-inset-top));">
+    <nav aria-label="Primary Navigation" class="liquid-glass-nav pointer-events-auto rounded-full px-1.5 sm:px-2 py-1.5 flex items-center gap-0.5 sm:gap-1.5 select-none max-w-full overflow-x-auto no-scrollbar">
+      <button type="button" onclick="navigateTo('home')" id="nav-btn-home" class="liquid-active-pill type-nav min-h-[44px] px-3.5 sm:px-5 rounded-full uppercase transition-all duration-200 text-ink flex items-center gap-1.5 sm:gap-2 whitespace-nowrap">
+        <i data-lucide="home" class="w-3.5 h-3.5" aria-hidden="true"></i>
+        <span>Home</span>
+      </button>
+
+      <button type="button" onclick="navigateTo('work')" id="nav-btn-work" class="type-nav min-h-[44px] px-3.5 sm:px-5 rounded-full uppercase transition-all duration-200 text-slate-600 hover:text-ink flex items-center gap-1.5 sm:gap-2 whitespace-nowrap">
+        <i data-lucide="briefcase" class="w-3.5 h-3.5" aria-hidden="true"></i>
+        <span>Work</span>
+      </button>
+
+      <button type="button" onclick="navigateTo('about')" id="nav-btn-about" class="type-nav min-h-[44px] px-3.5 sm:px-5 rounded-full uppercase transition-all duration-200 text-slate-600 hover:text-ink flex items-center gap-1.5 sm:gap-2 whitespace-nowrap">
+        <i data-lucide="user" class="w-3.5 h-3.5" aria-hidden="true"></i>
+        <span>About</span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- MAIN ROUTER CONTAINER                                                 -->
+  <!-- ===================================================================== -->
+  <main class="w-full max-w-6xl mx-auto px-5 sm:px-8 pt-28 sm:pt-40 pb-20">
+
+    <!-- =================================================================== -->
+    <!-- 3. ABOUT VIEW (#view-about) - BIOGRAPHY & WORK EXPERIENCE           -->
+    <!-- =================================================================== -->
+    <div id="view-about" class="hidden space-y-24">
+
+      <!-- Strong Editorial Opening -->
+      <header class="space-y-6 max-w-4xl">
+        <span class="type-meta uppercase text-[#5B3CC4] block">Personal &amp; Professional Introduction</span>
+        <h1 class="type-page-title text-slate-900">Naitri Soni</h1>
+        <p class="type-section italic text-[#5B3CC4] leading-snug">
+          Multidisciplinary designer based in Bangalore, bridging digital product systems, brand identities, tactile packaging, and visual storytelling.
+        </p>
+        <p class="type-meta uppercase text-slate-600 flex items-center gap-2.5 pt-1">
+          <span class="w-2 h-2 rounded-full bg-emerald-500" aria-hidden="true"></span>
+          <span>Bangalore, India : Product, Brand, Packaging &amp; Visual Design</span>
+        </p>
+      </header>
+
+      <!-- 01. Who I Am & Multidisciplinary Practice (Open 2-Column Narrative) -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+        <div class="lg:col-span-6 space-y-5 max-w-prose">
+          <span class="type-meta uppercase text-[#5B3CC4] block">01 / Who I Am</span>
+          <h2 class="type-section text-slate-900">Curiosity Meets Craft</h2>
+          <p class="type-body">
+            I am a multidisciplinary designer whose practice moves fluently between digital products and physical brand experiences. Driven by curiosity and a love for visual clarity, I focus on turning complex ideas into intuitive interfaces, coherent identities, and tangible artefacts that communicate meaningfully.
+          </p>
+          <p class="type-body">
+            Rather than separating digital UX from brand and packaging, I approach every project as part of a connected ecosystem. Whether auditing a multi-module B2B corporate gifting platform, building a packaging system for food and fragrance brands, or crafting bilingual brand identities, my goal is to create work that feels intentional, structured, and human.
+          </p>
+        </div>
+
+        <div class="lg:col-span-6 space-y-5 max-w-prose">
+          <span class="type-meta uppercase text-[#5B3CC4] block">02 / Approach &amp; Interests</span>
+          <h2 class="type-section text-slate-900">How I Approach Design</h2>
+          <p class="type-body">
+            Every design challenge starts with understanding the context behind it: who the people are, how the system works, and where friction or ambiguity gets in the way. I enjoy working closely with fellow designers, developers, and stakeholders to align strategy, interaction hierarchy, and visual craft.
+          </p>
+          <p class="type-body font-medium text-slate-900">
+            My professional interests sit at the intersection of complex digital product experiences, brand identity systems, tactile packaging rituals, and visual storytelling that connects culture, utility, and emotion.
+          </p>
+        </div>
+      </section>
+
+      <!-- 03. Areas of Practice (Open Editorial Typographic Grid) -->
+      <section class="space-y-10">
+        <div class="max-w-2xl space-y-2">
+          <span class="type-meta uppercase text-[#5B3CC4] block">03 / Multidisciplinary Practice</span>
+          <h2 class="type-section text-slate-900">Areas I Work Across</h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-12">
+          <div class="space-y-2.5">
+            <span class="type-meta uppercase text-[#5B3CC4]">01 / Digital Products</span>
+            <h3 class="type-subheading text-slate-900">Product Design &amp; UI/UX</h3>
+            <p class="type-desc">
+              UX audits, experience evaluation, mobile and web interface design, information architecture, user flows, and collaborative UX/UI direction for B2B SaaS and consumer applications.
+            </p>
+          </div>
+
+          <div class="space-y-2.5">
+            <span class="type-meta uppercase text-[#5B3CC4]">02 / Identity Systems</span>
+            <h3 class="type-subheading text-slate-900">Brand Identity &amp; Rebranding</h3>
+            <p class="type-desc">
+              Logo systems, brand guidelines, bilingual typography, colour direction, and cohesive visual languages built for organisations, consumer brands, and inclusive communities.
+            </p>
+          </div>
+
+          <div class="space-y-2.5">
+            <span class="type-meta uppercase text-[#5B3CC4]">03 / Physical Touchpoints</span>
+            <h3 class="type-subheading text-slate-900">Packaging &amp; Gifting Design</h3>
+            <p class="type-desc">
+              Packaging structures, label hierarchies, multi-tier gifting concepts, and print collateral that translate brand personality into tactile, shelf-ready product experiences.
+            </p>
+          </div>
+
+          <div class="space-y-2.5">
+            <span class="type-meta uppercase text-[#5B3CC4]">04 / Visual Direction</span>
+            <h3 class="type-subheading text-slate-900">Art Direction &amp; Campaigns</h3>
+            <p class="type-desc">
+              Product photography planning, composition styling, seasonal campaign storytelling, and digital communication assets aligned across online and physical channels.
+            </p>
+          </div>
+
+          <div class="space-y-2.5">
+            <span class="type-meta uppercase text-[#5B3CC4]">05 / Narrative Craft</span>
+            <h3 class="type-subheading text-slate-900">Illustration &amp; Visual Storytelling</h3>
+            <p class="type-desc">
+              Minimal line illustrations, cultural motifs, brand storyboards, and instructional stop-motion sequences that communicate ideas visually beyond static layouts.
+            </p>
+          </div>
+
+          <div class="space-y-2.5">
+            <span class="type-meta uppercase text-[#5B3CC4]">06 / Design Thinking</span>
+            <h3 class="type-subheading text-slate-900">Design Reviews &amp; Research</h3>
+            <p class="type-desc">
+              Structured usability reviews, journey mapping, and cross-functional design critiques that ground visual and structural choices in real user needs.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04. Design Philosophy (Open 4-Column Editorial Layout) -->
+      <section class="space-y-10">
+        <div class="max-w-2xl space-y-2">
+          <span class="type-meta uppercase text-[#5B3CC4] block">04 / Guiding Principles</span>
+          <h2 class="type-section text-slate-900">Design Philosophy</h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="space-y-2.5">
+            <span class="type-meta text-[#5B3CC4] uppercase">01 / Clarity</span>
+            <h3 class="type-subheading text-slate-900">Structure First</h3>
+            <p class="type-desc">
+              Good visual craft depends on clear hierarchy, organised workflows, and removing friction before adding decoration.
+            </p>
+          </div>
+
+          <div class="space-y-2.5">
+            <span class="type-meta text-[#5B3CC4] uppercase">02 / Continuity</span>
+            <h3 class="type-subheading text-slate-900">Connected Ecosystems</h3>
+            <p class="type-desc">
+              Every brand touchpoint, from software screens to physical packaging and campaigns, should feel part of the same conversation.
+            </p>
+          </div>
+
+          <div class="space-y-2.5">
+            <span class="type-meta text-[#5B3CC4] uppercase">03 / Empathy</span>
+            <h3 class="type-subheading text-slate-900">Human Context</h3>
+            <p class="type-desc">
+              Observing how people actually interact with tools, spaces, and products guides meaningful improvements over assumptions.
+            </p>
+          </div>
+
+          <div class="space-y-2.5">
+            <span class="type-meta text-[#5B3CC4] uppercase">04 / Curiosity</span>
+            <h3 class="type-subheading text-slate-900">Playful Exploration</h3>
+            <p class="type-desc">
+              Experimenting with illustration, colour, and storytelling keeps design fresh while serving real strategic objectives.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05. Education Subsection (Clearly Organised Editorial Layout) -->
+      <section class="space-y-8">
+        <div class="max-w-2xl space-y-2">
+          <span class="type-meta uppercase text-[#5B3CC4] block">05 / Academic Foundation</span>
+          <h2 class="type-section text-slate-900">Education</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-4xl">
+          <div class="space-y-2 pl-5 border-l-2 border-[#5B3CC4]">
+            <span class="type-meta uppercase text-[#5B3CC4] block">Postgraduate Degree</span>
+            <h3 class="type-subheading text-slate-900">MA in Design &amp; Visual Communications</h3>
+            <p class="type-desc text-slate-800">Srishti Manipal Institute of Art, Design and Technology</p>
+          </div>
+
+          <div class="space-y-2 pl-5 border-l-2 border-slate-400">
+            <span class="type-meta uppercase text-slate-600 block">Undergraduate Degree</span>
+            <h3 class="type-subheading text-slate-900">BVA in Design &amp; Applied Arts</h3>
+            <p class="type-desc text-slate-800">The Maharaja Sayajirao University of Baroda</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06. Work Experience (Distinct Editorial Career Timeline Inside About) -->
+      <section aria-label="Work Experience" class="space-y-12 pt-4">
+        <div class="max-w-3xl space-y-3">
+          <span class="type-meta uppercase text-[#5B3CC4] block">06 / Career Timeline</span>
+          <h2 class="type-section text-slate-900">Work Experience</h2>
+          <p class="type-body">
+            A chronological overview of my professional experience across product design, brand identity, packaging, art direction, and multidisciplinary visual communication.
+          </p>
+        </div>
+
+        <div class="relative pl-6 sm:pl-10 space-y-14 border-l border-[#93C5FD]/60">
+
+          <!-- 01. FiniteLoop (Includes OpenEgo as a brand experience within FiniteLoop) -->
+          <article class="relative space-y-5">
+            <span class="absolute -left-[29px] sm:-left-[45px] top-1.5 w-2.5 h-2.5 rounded-full bg-[#5B3CC4] ring-4 ring-[#F0F7FD]" aria-hidden="true"></span>
+
+            <div class="space-y-1">
+              <span class="type-meta uppercase text-[#5B3CC4] block">01</span>
+              <h3 class="type-section text-slate-900">FiniteLoop</h3>
+              <p class="type-subheading text-slate-800">UI/UX Designer</p>
+            </div>
+
+            <div class="max-w-3xl space-y-4">
+              <p class="type-body">
+                Worked on digital product experiences across healthcare and SaaS, designing web and mobile applications. My work involved translating business requirements into user flows, wireframes, prototypes and high-fidelity interfaces. I also contributed to design systems, reusable components and responsive layouts while collaborating with developers and stakeholders to improve product usability and accessibility.
+              </p>
+
+              <p class="type-meta uppercase text-slate-500">
+                Key Work: Product design &middot; UX improvements &middot; User flows &middot; Wireframing &middot; Prototyping &middot; High-fidelity UI &middot; Design systems &middot; Responsive interfaces &middot; Marketing presentations
+              </p>
+
+              <!-- Brand Experience Within FiniteLoop: OpenEgo -->
+              <div class="pl-5 border-l-2 border-[#5B3CC4] space-y-3 pt-2 mt-4">
+                <div class="space-y-0.5">
+                  <span class="type-meta uppercase text-[#5B3CC4] block">Brand Experience Within FiniteLoop</span>
+                  <h4 class="type-subheading text-slate-900">OpenEgo : Brand &amp; Product Designer</h4>
+                </div>
+                <p class="type-desc text-slate-800">
+                  Worked across the brand's visual identity, product packaging, digital presence and marketing communication. My role involved developing packaging concepts for perfumes, incense sticks, roll-ons, saree scents and gifting collections, along with designing labels, bottle graphics and other physical brand touchpoints. I also worked on the e-commerce experience, product storytelling, social media campaigns, product launches, creative direction and brand communication.
+                </p>
+                <p class="type-meta uppercase text-slate-500">
+                  Key Work: Brand identity &middot; Packaging design &middot; Product design &middot; E-commerce UI &middot; Product photography &middot; Art direction &middot; Campaign creatives &middot; SEO content &middot; Retail displays &middot; Gifting collections
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02. Freelance / Self-employed -->
+          <article class="relative space-y-4">
+            <span class="absolute -left-[29px] sm:-left-[45px] top-1.5 w-2.5 h-2.5 rounded-full bg-slate-900 ring-4 ring-[#F0F7FD]" aria-hidden="true"></span>
+
+            <div class="space-y-1">
+              <span class="type-meta uppercase text-[#5B3CC4] block">02</span>
+              <h3 class="type-section text-slate-900">Freelance</h3>
+              <p class="type-subheading text-slate-800">Designer &amp; Creative Consultant</p>
+            </div>
+
+            <div class="max-w-3xl space-y-3">
+              <p class="type-body">
+                Worked independently with startups on design and communication requirements, taking projects from initial concepts through to final execution. My work covered digital experiences, brand identity, packaging, presentations and marketing materials, managing different creative requirements across multiple projects.
+              </p>
+              <p class="type-meta uppercase text-slate-500">
+                Key Work: UI/UX &middot; Branding &middot; Packaging &middot; Visual communication &middot; Social media design &middot; Presentations &middot; Creative consulting
+              </p>
+            </div>
+          </article>
+
+          <!-- 03. Vivi5 Studios -->
+          <article class="relative space-y-4">
+            <span class="absolute -left-[29px] sm:-left-[45px] top-1.5 w-2.5 h-2.5 rounded-full bg-slate-700 ring-4 ring-[#F0F7FD]" aria-hidden="true"></span>
+
+            <div class="space-y-1">
+              <span class="type-meta uppercase text-[#5B3CC4] block">03</span>
+              <h3 class="type-section text-slate-900">Vivi5 Studios</h3>
+              <p class="type-subheading text-slate-800">Designer Consultant</p>
+            </div>
+
+            <div class="max-w-3xl space-y-3">
+              <p class="type-body">
+                Worked on branding and visual communication assignments, creating visual assets and digital illustrations for different creative requirements. Collaborated with multidisciplinary teams to develop concepts and deliver campaign and digital experience materials.
+              </p>
+              <p class="type-meta uppercase text-slate-500">
+                Key Work: Branding assets &middot; Digital illustrations &middot; Campaign concepts &middot; Visual communication
+              </p>
+            </div>
+          </article>
+
+          <!-- 04. Ashva -->
+          <article class="relative space-y-4">
+            <span class="absolute -left-[29px] sm:-left-[45px] top-1.5 w-2.5 h-2.5 rounded-full bg-slate-700 ring-4 ring-[#F0F7FD]" aria-hidden="true"></span>
+
+            <div class="space-y-1">
+              <span class="type-meta uppercase text-[#5B3CC4] block">04</span>
+              <h3 class="type-section text-slate-900">Ashva</h3>
+              <p class="type-subheading text-slate-800">UI/UX &amp; Graphic Designer</p>
+            </div>
+
+            <div class="max-w-3xl space-y-3">
+              <p class="type-body">
+                Worked on digital products and visual communication for healthcare and physiotherapy-related experiences. Designed mobile and tablet applications for physiotherapists and healthcare professionals, along with rehabilitation game interfaces for elderly patients. Also contributed to responsive websites and supporting graphic design materials for marketing and exhibitions.
+              </p>
+              <p class="type-meta uppercase text-slate-500">
+                Key Work: Healthcare UI/UX &middot; Mobile and tablet applications &middot; Rehabilitation game interfaces &middot; Responsive websites &middot; Brochures &middot; Exhibition standees &middot; Merchandise
+              </p>
+            </div>
+          </article>
+
+          <!-- 05. Believe Pte Ltd -->
+          <article class="relative space-y-4">
+            <span class="absolute -left-[29px] sm:-left-[45px] top-1.5 w-2.5 h-2.5 rounded-full bg-slate-600 ring-4 ring-[#F0F7FD]" aria-hidden="true"></span>
+
+            <div class="space-y-1">
+              <span class="type-meta uppercase text-[#5B3CC4] block">05</span>
+              <h3 class="type-section text-slate-900">Believe Pte Ltd</h3>
+              <p class="type-subheading text-slate-800">Creative Designer</p>
+            </div>
+
+            <div class="max-w-3xl space-y-3">
+              <p class="type-body">
+                Worked on digital marketing and creative communication, designing landing pages, social media creatives, digital advertisements and campaign assets. Contributed to maintaining a consistent visual language across marketing materials.
+              </p>
+              <p class="type-meta uppercase text-slate-500">
+                Key Work: Landing page design &middot; Social media creatives &middot; Digital advertisements &middot; Campaign design
+              </p>
+            </div>
+          </article>
+
+          <!-- 06. Earlier Roles & Internships -->
+          <article class="relative space-y-5">
+            <span class="absolute -left-[29px] sm:-left-[45px] top-1.5 w-2.5 h-2.5 rounded-full bg-slate-400 ring-4 ring-[#F0F7FD]" aria-hidden="true"></span>
+
+            <div class="space-y-1">
+              <span class="type-meta uppercase text-[#5B3CC4] block">06 / Earlier Experience</span>
+              <h3 class="type-section text-slate-900">Earlier Roles &amp; Internships</h3>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-3xl pt-1">
+              <div class="space-y-1 pl-4 border-l-2 border-[#D4E4F2]">
+                <h4 class="type-subheading text-slate-900">Soul &amp; Science Consultancy</h4>
+                <p class="type-desc text-slate-700">Visual Artist</p>
+              </div>
+
+              <div class="space-y-1 pl-4 border-l-2 border-[#D4E4F2]">
+                <h4 class="type-subheading text-slate-900">Swift Media Labs</h4>
+                <p class="type-desc text-slate-700">Graphic Designer</p>
+              </div>
+
+              <div class="space-y-1 pl-4 border-l-2 border-[#D4E4F2]">
+                <h4 class="type-subheading text-slate-900">Internships</h4>
+                <p class="type-desc text-slate-700">Vivi5 Studios and Dentsu Webchutney</p>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Bottom Action Link -->
+      <section class="pt-4 flex flex-wrap items-center justify-end gap-4">
+        <button type="button" onclick="navigateTo('work')" class="type-btn min-h-[48px] px-7 py-3.5 rounded-full bg-slate-900 hover:bg-[#5B3CC4] text-white uppercase transition-colors inline-flex items-center gap-2 whitespace-nowrap">
+          <span>Explore Case Studies</span>
+          <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+        </button>
+      </section>
+
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- 5. FULL-PAGE PROJECT VIEW (#view-project) - OPEN EDITORIAL STORY    -->
+    <!-- =================================================================== -->
+    <div id="view-home" class="space-y-24 sm:space-y-32">
+
+      <!-- HERO SECTION: SPACIOUS TYPOGRAPHIC STATEMENT + PLAYFUL INLINE SVGS -->
+      <section class="max-w-5xl mx-auto text-center pt-4 sm:pt-8 pb-4 space-y-10">
+
+        <!-- Rounded Location Badge -->
+        <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white/85 backdrop-blur-md border border-[#D4E4F2] text-slate-700 type-meta uppercase shadow-sm">
+          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" aria-hidden="true"></span>
+          <span>Naitri Soni : Bangalore, India</span>
+        </div>
+
+        <!-- Hero Headline: Baskerville Editorial Scale + Playful Inline Illustrations + Rotating Role -->
+        <h1 class="type-hero text-slate-900 select-none text-center mx-auto">
+          <span class="italic text-slate-800">Driven by curiosity</span>
+
+          <!-- 1. Blue Outlined Doodle Flower SVG -->
+          <span class="inline-flex items-center align-middle mx-1.5" aria-hidden="true">
+            <svg class="text-blue-600" style="width: 0.9em; height: 0.9em;" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M50 35 C50 15, 30 15, 30 35 C15 35, 15 55, 35 55 C15 55, 15 75, 35 75 C35 95, 55 95, 55 75 C55 95, 75 95, 75 75 C95 75, 95 55, 75 55 C95 55, 95 35, 75 35 C75 15, 50 15, 50 35 Z" fill="rgba(219, 234, 254, 0.55)" />
+            </svg>
+          </span>
+
+          <span class="font-bold text-slate-900">and a love for all things creative,</span>
+
+          <!-- 2. Lavender & Pink Dual-Circle Pill Graphic -->
+          <span class="inline-flex items-center align-middle mx-1.5 rounded-full overflow-hidden border border-purple-200/90 shadow-sm -rotate-3 bg-white/90" style="width: 1.45em; height: 0.8em;" aria-hidden="true">
+            <svg class="w-full h-full" viewBox="0 0 80 42">
+              <circle cx="26" cy="21" r="13" fill="#C4B5FD" />
+              <circle cx="54" cy="21" r="13" fill="#F472B6" opacity="0.82" />
+            </svg>
+          </span>
+
+          <!-- 3. Pink & Orange Pill-Shaped Decorative Toggle -->
+          <span class="inline-flex items-center align-middle mx-1.5 rounded-full overflow-hidden shadow-sm border border-pink-200/80" style="width: 1.45em; height: 0.78em;" aria-hidden="true">
+            <svg class="w-full h-full" viewBox="0 0 88 46" preserveAspectRatio="none">
+              <rect width="88" height="46" rx="23" fill="#F472B6" />
+              <path d="M36 0 H88 V46 H54 Z" fill="#FB923C" />
+              <circle cx="67" cy="23" r="10" fill="#FFE4E6" />
+            </svg>
+          </span>
+
+          <span class="text-slate-800">I work as a</span>
+
+          <!-- Dynamic Rotating Role (ONLY this rotates) -->
+          <span id="role-wrapper" class="mx-1">
+            <span id="role-text" class="italic text-[#5B3CC4]">Brand Designer</span>
+          </span><span class="text-slate-800">,</span>
+
+          <!-- 4. Purple Outlined Doodle Flower SVG -->
+          <span class="inline-flex items-center align-middle mx-1.5" aria-hidden="true">
+            <svg class="text-purple-600" style="width: 0.9em; height: 0.9em;" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M50 30 C40 10, 20 20, 30 40 C10 40, 10 65, 30 70 C20 90, 45 95, 50 75 C55 95, 80 90, 70 70 C90 65, 90 40, 70 40 C80 20, 60 10, 50 30 Z" fill="rgba(243, 232, 255, 0.55)" />
+            </svg>
+          </span>
+
+          <span class="italic text-slate-800">turning ideas into thoughtful visuals,</span>
+
+          <!-- 5. Sky-Blue & Lime-Green Wave Pill-Shaped Illustration -->
+          <span class="inline-flex items-center align-middle mx-1.5 rounded-full overflow-hidden shadow-sm border border-lime-200" style="width: 1.65em; height: 0.8em;" aria-hidden="true">
+            <svg class="w-full h-full" viewBox="0 0 100 48" preserveAspectRatio="none">
+              <rect width="100" height="48" fill="#BEF264" />
+              <path d="M0,22 Q42,2 70,26 T100,16 L100,0 L0,0 Z" fill="#7DD3FC" />
+              <path d="M0,38 Q32,18 64,42 L100,48 L0,48 Z" fill="#93C5FD" opacity="0.65" />
+            </svg>
+          </span>
+
+          <span class="font-bold text-slate-900">experiences and identities.</span>
+        </h1>
+
+        <!-- Primary & Secondary Actions (Hick's Law & Fitts's Law) -->
+        <div class="flex flex-wrap items-center justify-center gap-4 pt-2">
+          <button type="button" onclick="navigateTo('work')" class="type-btn min-h-[48px] px-8 py-3.5 rounded-full bg-slate-900 hover:bg-[#5B3CC4] text-white uppercase transition-colors duration-300 shadow-sm inline-flex items-center gap-2.5">
+            <span>Explore Work</span>
+            <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+          </button>
+          <button type="button" onclick="navigateTo('about')" class="type-btn min-h-[48px] px-8 py-3.5 rounded-full bg-white/80 hover:bg-white border border-[#D4E4F2] text-slate-800 uppercase transition-colors duration-300">
+            <span>About Me</span>
+          </button>
+        </div>
+
+      </section>
+
+      <!-- WHAT I DO SECTION: OPEN EDITORIAL 3-COLUMN LAYOUT (NO BOX-IN-BOX) -->
+      <section aria-labelledby="what-i-do-heading" class="pt-12 space-y-12">
+        <div class="max-w-2xl space-y-2">
+          <span class="type-meta uppercase text-[#5B3CC4] block">Capabilities &amp; Practice</span>
+          <h2 id="what-i-do-heading" class="type-section text-slate-900">What I Do</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-x-10 gap-y-12">
+          <!-- Pillar 01 -->
+          <article class="space-y-5 flex flex-col justify-between">
+            <div class="space-y-4">
+              <span class="type-meta uppercase text-[#5B3CC4] block">01 / Product &amp; UI/UX</span>
+              <p class="type-desc">
+                I evaluate and architect digital workspaces, B2B SaaS platforms, and intuitive user interfaces, translating complex operational requirements into structured product hierarchies and cohesive interactive experiences.
+              </p>
+            </div>
+            <p class="type-meta text-slate-500 pt-2">
+              B2B SaaS &middot; UX Audits &middot; Product Flows
+            </p>
+          </article>
+
+          <!-- Pillar 02 -->
+          <article class="space-y-5 flex flex-col justify-between">
+            <div class="space-y-4">
+              <span class="type-meta uppercase text-[#5B3CC4] block">02 / Packaging &amp; Identity</span>
+              <p class="type-desc">
+                I build cohesive brand ecosystems spanning visual identities, label architectures, gifting experiences, and art direction, connecting physical packaging details with digital brand storytelling.
+              </p>
+            </div>
+            <p class="type-meta text-slate-500 pt-2">
+              Brand Systems &middot; Packaging &middot; Art Direction
+            </p>
+          </article>
+
+          <!-- Pillar 03 -->
+          <article class="space-y-5 flex flex-col justify-between">
+            <div class="space-y-4">
+              <span class="type-meta uppercase text-[#5B3CC4] block">03 / Systems &amp; Research</span>
+              <p class="type-desc">
+                I conduct qualitative design research, map user journeys, and guide cross-functional design reviews, grounding visual and structural decisions in real human insights across expanding ecosystems.
+              </p>
+            </div>
+            <p class="type-meta text-slate-500 pt-2">
+              UX Research &middot; Design Reviews &middot; Inclusion
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- SELECTED WORK SECTION: IMAGE-LED EDITORIAL PREVIEWS (TOP 3 PROJECTS) -->
+      <section aria-labelledby="selected-work-heading" class="pt-12 space-y-12">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div class="space-y-2">
+            <span class="type-meta uppercase text-[#5B3CC4] block">Selected Works</span>
+            <h2 id="selected-work-heading" class="type-section text-slate-900">Featured Case Studies</h2>
+          </div>
+          <button type="button" onclick="navigateTo('work')" class="self-start sm:self-auto type-btn uppercase text-slate-800 hover:text-[#5B3CC4] inline-flex items-center gap-2 min-h-[44px] transition-colors">
+            <span>View All 8 Projects</span>
+            <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <!-- Spacious 2-Column Image-Led Editorial Grid (Top 3 Projects: 1 Full-Width + 2 Side-by-Side) -->
+        <div id="home-featured-grid" class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-16">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </section>
+
+      <!-- SKILLS SECTION: OPEN EDITORIAL 4-COLUMN GRID (NO BOXED WIDGETS) -->
+      <section aria-labelledby="skills-heading" class="pt-12 space-y-12">
+        <div class="max-w-2xl space-y-2">
+          <span class="type-meta uppercase text-[#5B3CC4] block">Toolbox &amp; Disciplines</span>
+          <h2 id="skills-heading" class="type-section text-slate-900">Skills &amp; Expertise</h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-10">
+          <div class="space-y-3 pt-2">
+            <i data-lucide="monitor" class="w-5 h-5 text-[#5B3CC4]" aria-hidden="true"></i>
+            <h3 class="type-subheading text-slate-900">Product &amp; UI/UX</h3>
+            <p class="type-desc">
+              UX audits, experience evaluation, interface direction, wireframing, prototyping, and responsive web application workflows.
+            </p>
+          </div>
+
+          <div class="space-y-3 pt-2">
+            <i data-lucide="package" class="w-5 h-5 text-[#5B3CC4]" aria-hidden="true"></i>
+            <h3 class="type-subheading text-slate-900">Brand &amp; Packaging</h3>
+            <p class="type-desc">
+              Visual identity systems, packaging layouts, label hierarchies, gifting concepts, and cohesive product presentation across formats.
+            </p>
+          </div>
+
+          <div class="space-y-3 pt-2">
+            <i data-lucide="layers" class="w-5 h-5 text-[#5B3CC4]" aria-hidden="true"></i>
+            <h3 class="type-subheading text-slate-900">Design Systems</h3>
+            <p class="type-desc">
+              Reusable component patterns, typography scales, collaborative design reviews, and product-wide visual consistency with engineering teams.
+            </p>
+          </div>
+
+          <div class="space-y-3 pt-2">
+            <i data-lucide="sparkles" class="w-5 h-5 text-[#5B3CC4]" aria-hidden="true"></i>
+            <h3 class="type-subheading text-slate-900">Visual Storytelling</h3>
+            <p class="type-desc">
+              Product photography art direction, seasonal campaign narratives, illustration exploration, and editorial visual communication.
+            </p>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- 2. WORK VIEW (#view-work) - 8 MAIN PORTFOLIO PROJECTS               -->
+    <!-- =================================================================== -->
+    <div id="view-work" class="hidden space-y-16">
+
+      <header class="space-y-6 max-w-3xl">
+        <span class="type-meta uppercase text-[#5B3CC4] block">Portfolio Archive</span>
+        <h1 class="type-page-title text-slate-900">Selected Work</h1>
+        <p class="type-body">
+          A curated collection of eight multidisciplinary projects spanning digital product design, mobile interfaces, UX evaluation, brand identity, packaging systems, motion communication, and design research.
+        </p>
+
+        <!-- Category Filter Pills (Comfortable Fitts's Law Targets) -->
+        <div class="flex items-center flex-wrap gap-2.5 pt-2" role="group" aria-label="Filter projects by discipline">
+          <button type="button" onclick="filterWorkArchive('all')" id="wfilter-all" class="type-btn min-h-[44px] px-5 py-2.5 rounded-full bg-slate-900 text-white transition-colors">
+            All (8)
+          </button>
+          <button type="button" onclick="filterWorkArchive('Product Design')" id="wfilter-Product Design" class="type-btn min-h-[44px] px-5 py-2.5 rounded-full bg-white/80 border border-[#D4E4F2] text-slate-700 hover:text-slate-900 hover:bg-white transition-colors">
+            Product Design (3)
+          </button>
+          <button type="button" onclick="filterWorkArchive('Branding & Packaging')" id="wfilter-Branding & Packaging" class="type-btn min-h-[44px] px-5 py-2.5 rounded-full bg-white/80 border border-[#D4E4F2] text-slate-700 hover:text-slate-900 hover:bg-white transition-colors">
+            Branding &amp; Packaging (5)
+          </button>
+        </div>
+      </header>
+
+      <!-- 8 Main Portfolio Projects Open Editorial Grid -->
+      <section class="pt-6">
+        <div id="work-main-grid" class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-16">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </section>
+
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- 5. FULL-PAGE PROJECT VIEW (#view-project) - OPEN EDITORIAL STORY    -->
+    <!-- =================================================================== -->
+    <div id="view-project" class="hidden space-y-20">
+
+      <!-- Top Back Navigation -->
+      <div>
+        <button type="button" onclick="navigateTo('work')" class="type-btn min-h-[44px] inline-flex items-center gap-2 text-slate-700 hover:text-[#5B3CC4] uppercase transition-colors">
+          <i data-lucide="arrow-left" class="w-4 h-4" aria-hidden="true"></i>
+          <span>Back to Work</span>
+        </button>
+      </div>
+
+      <!-- Full Editorial Case Study Content (No Giant Wrapper Card) -->
+      <article id="project-page-content" class="space-y-16">
+        <!-- Populated dynamically via JS -->
+      </article>
+
+      <!-- Suggested Next Projects Section -->
+      <section aria-labelledby="suggested-projects-heading" class="pt-16 space-y-10">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div class="space-y-2">
+            <span class="type-meta uppercase text-[#5B3CC4] block">Continue Exploring</span>
+            <h2 id="suggested-projects-heading" class="type-section text-slate-900">Suggested Next Projects</h2>
+          </div>
+          <button type="button" onclick="navigateTo('work')" class="self-start sm:self-auto type-btn uppercase text-slate-800 hover:text-[#5B3CC4] inline-flex items-center gap-2 min-h-[44px] transition-colors">
+            <span>View All 8 Projects</span>
+            <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <div id="suggested-projects-grid" class="grid grid-cols-1 md:grid-cols-3 gap-x-8 gap-y-12">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </section>
+
+    </div>
+
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- MINIMALIST EDITORIAL FOOTER (NO CONTACT SECTION / NO HIRE ME)         -->
+  <!-- ===================================================================== -->
+  <footer class="max-w-6xl mx-auto px-5 sm:px-8 pt-10 pb-14 flex flex-col sm:flex-row items-center justify-between gap-6">
+    <div class="flex items-center gap-3">
+      <span class="font-serif text-xl text-slate-900">Naitri Soni</span>
+      <span class="text-slate-300" aria-hidden="true">/</span>
+      <span class="type-meta text-slate-500 uppercase">Multidisciplinary Designer</span>
+    </div>
+
+    <div class="flex items-center flex-wrap justify-center gap-6 type-meta uppercase text-slate-600">
+      <button type="button" onclick="navigateTo('home')" class="min-h-[44px] hover:text-slate-900 transition-colors">Home</button>
+      <button type="button" onclick="navigateTo('work')" class="min-h-[44px] hover:text-slate-900 transition-colors">Work</button>
+      <button type="button" onclick="navigateTo('about')" class="min-h-[44px] hover:text-slate-900 transition-colors">About</button>
+      <a href="https://www.linkedin.com/in/naitrisoni/" target="_blank" rel="noreferrer" class="min-h-[44px] inline-flex items-center hover:text-[#5B3CC4] transition-colors">LinkedIn</a>
+      <a href="https://www.behance.net/NaitriSoni16" target="_blank" rel="noreferrer" class="min-h-[44px] inline-flex items-center hover:text-[#5B3CC4] transition-colors">Behance</a>
+    </div>
+
+    <p class="type-meta text-slate-400">
+      &copy; 2026 Naitri Soni
+    </p>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- APPLICATION DATA & INTERACTIVE LOGIC                                  -->
+  <!-- ===================================================================== -->
+  <script>
+    // EXACT 8 MAIN PROJECTS DATA REGISTRY
+    const MAIN_PROJECTS = [
+      {
+        id: 'revere',
+        num: '01',
+        title: 'Revére',
+        subtitle: 'Designing a more cohesive corporate gifting management experience',
+        category: 'Product Design',
+        discipline: 'UX Audit · Product Design · UX/UI · Design Direction',
+        domain: 'B2B Corporate Gifting Platform',
+        summary: 'A B2B corporate gifting management platform uniting campaign management, project coordination, product catalogues, CRM, orders, assembly, packaging, and shipping into one digital workspace.',
+        tags: ['B2B SaaS', 'UX Audit', 'UX/UI Direction'],
+        img: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80',
+        featured: true,
+        metaBadges: ['B2B Corporate Gifting Platform', 'Live Application'],
+        overviewParagraphs: [
+          'Revére is a B2B corporate gifting management platform that brings different stages of gifting operations into one digital workspace. The application supports campaign management, project coordination, product catalogues, CRM, orders, assembly, packaging, and shipping.',
+          'My role involved reviewing the existing application, conducting a UX audit, identifying experience-related issues, and recommending improvements. I guided audit discussions, reviewed design work, collaborated with designers and developers, and provided UX/UI direction. I also contributed to design decisions across the application, helping the team consider the product as one connected experience rather than a collection of independent modules.'
+        ],
+        projectInfo: [
+          { label: 'Product', value: 'Revére' },
+          { label: 'Industry', value: 'Corporate Gifting' },
+          { label: 'Platform', value: 'Web Application' },
+          { label: 'Product type', value: 'B2B SaaS' },
+          { label: 'Role', value: 'Product Designer' },
+          { label: 'Responsibilities', value: 'UX Audit, UX Evaluation, User Journey Mapping, Design Reviews, UX/UI Direction' },
+          { label: 'Approach', value: 'Product-requirement-led evaluation' },
+          { label: 'Status', value: 'Live Application', link: 'https://revereapplication.vercel.app' },
+          { label: 'Duration', value: 'Not specified' }
+        ],
+        myContribution: 'I reviewed the application, identified issues, and suggested improvements. I guided the audit and discussed findings with the team, guided developers by providing UX/UI direction, collaborated with designers and developers, and contributed to design decisions across the application.',
+        problemContextIntro: 'Corporate gifting is not a single-step activity. It involves multiple people, products, decisions, and operational stages. A typical gifting operation can involve:',
+        problemStages: [
+          'Understanding a client\'s gifting requirements.',
+          'Planning campaigns and projects.',
+          'Selecting appropriate products and gifts.',
+          'Coordinating customer and supplier information.',
+          'Managing orders.',
+          'Preparing gifts through assembly and packaging.',
+          'Coordinating shipping and delivery.'
+        ],
+        problemContextClosing: 'Revére brings these different functions into one platform.',
+        uxQuestion: 'How can a multi-module corporate gifting platform provide a coherent experience across planning, product selection, order management, and fulfilment?',
+        personasIntro: 'I initially mapped the product around two important user types. These are provisional personas based on the product\'s functionality, not confirmed interview participants.',
+        personas: [
+          {
+            initials: 'GM',
+            badge: 'Primary Provisional Persona',
+            title: 'Persona 01: Corporate Gifting Manager',
+            roleSummary: 'Responsible for planning and coordinating gifting projects.',
+            profile: 'A professional managing corporate gifting requirements, coordinating projects, selecting gifts, and keeping track of orders and delivery activities.',
+            goals: [
+              'Organise multiple gifting campaigns.',
+              'Access products and gift options.',
+              'Coordinate projects and client requirements.',
+              'Track order progress.',
+              'Maintain visibility across the gifting process.'
+            ],
+            frustrations: [
+              'Having to move between multiple modules.',
+              'Difficulty locating relevant information.',
+              'Unclear order or project status.',
+              'Repeating information across workflows.',
+              'Difficulty understanding what action comes next.'
+            ],
+            needs: [
+              'Clear dashboard and navigation.',
+              'Structured project information.',
+              'Accessible product catalogues.',
+              'Clear order status and workflow visibility.'
+            ]
+          },
+          {
+            initials: 'OC',
+            badge: 'Secondary Provisional Persona',
+            title: 'Persona 02: Operations Coordinator',
+            roleSummary: 'Responsible for coordinating fulfilment-related activities.',
+            profile: 'A professional involved in managing operational stages such as order processing, assembly, packaging, and shipping.',
+            goals: [
+              'Access order details.',
+              'Coordinate assembly activities.',
+              'Check packaging information.',
+              'Monitor shipping progress.',
+              'Maintain accurate operational records.'
+            ],
+            frustrations: [
+              'Incomplete order information.',
+              'Unclear handoffs between operational stages.',
+              'Difficulty identifying pending activities.',
+              'Inconsistent status information.'
+            ],
+            needs: [
+              'Accessible order information.',
+              'Clear operational statuses.',
+              'Structured assembly and packaging workflows.',
+              'Visibility into shipping information.'
+            ]
+          }
+        ],
+        personasNote: 'These personas represent plausible platform users inferred from the modules. Validate their job responsibilities, needs and frustrations before presenting them as research findings.',
+        journeySubtitle: 'Primary journey: Managing a corporate gifting campaign. Hypothesised workflow based on the product modules; verify the actual sequence against the application.',
+        journeyStages: [
+          {
+            step: '01',
+            title: 'Understand the requirement',
+            goal: 'Understand the gifting requirement and organise the work.',
+            actions: [
+              'Identify campaign requirements.',
+              'Review project information.',
+              'Organise relevant references.'
+            ],
+            friction: 'Information scattered across sections'
+          },
+          {
+            step: '02',
+            title: 'Plan the campaign',
+            goal: 'Set up and organise the gifting activity.',
+            actions: [
+              'Create or access a campaign.',
+              'Organise the associated project.',
+              'Review campaign information.'
+            ],
+            friction: 'Unclear hierarchy or navigation'
+          },
+          {
+            step: '03',
+            title: 'Explore and select gifts',
+            goal: 'Identify suitable products and gift options.',
+            actions: [
+              'Explore product catalogues.',
+              'Review gift options.',
+              'Access relevant product information.'
+            ],
+            friction: 'Product information discoverability'
+          },
+          {
+            step: '04',
+            title: 'Coordinate orders',
+            goal: 'Manage order information and related records.',
+            actions: [
+              'Access CRM information.',
+              'Organise orders.',
+              'Review order details and status.'
+            ],
+            friction: 'Order visibility and information organisation'
+          },
+          {
+            step: '05',
+            title: 'Prepare the gifts',
+            goal: 'Coordinate the fulfilment process.',
+            actions: [
+              'Coordinate assembly.',
+              'Review packaging information.',
+              'Manage operational details.'
+            ],
+            friction: 'Handoffs between operational modules'
+          },
+          {
+            step: '06',
+            title: 'Ship and track',
+            goal: 'Manage shipment information and delivery progress.',
+            actions: [
+              'Access shipping details.',
+              'Review available shipment information.',
+              'Track delivery status where supported.'
+            ],
+            friction: 'Visibility of fulfilment progress'
+          }
+        ],
+        journeyComparisonTable: [
+          { stage: 'Requirement', goal: 'Understand the brief', area: 'Projects / References', consideration: 'Information clarity' },
+          { stage: 'Planning', goal: 'Organise campaign', area: 'Campaigns', consideration: 'Navigation' },
+          { stage: 'Selection', goal: 'Choose gifts', area: 'Gifts / Products', consideration: 'Discoverability' },
+          { stage: 'Coordination', goal: 'Manage orders', area: 'CRM / Orders', consideration: 'Information hierarchy' },
+          { stage: 'Preparation', goal: 'Prepare gifts', area: 'Assembly / Packaging', consideration: 'Workflow clarity' },
+          { stage: 'Delivery', goal: 'Track shipment', area: 'Shipping', consideration: 'Status visibility' }
+        ],
+        journeyNote: 'These potential friction points are audit questions, not confirmed problems. Replace them with actual findings once verified examples from the review are added.',
+        auditMethodologySteps: [
+          { step: '01', title: 'Product understanding', desc: 'Reviewed the product requirements and understood the functional purpose of the different modules.' },
+          { step: '02', title: 'Experience evaluation', desc: 'Reviewed the application, navigation, interface hierarchy, and workflows to identify issues.' },
+          { step: '03', title: 'Identifying improvements', desc: 'Documented observations, identified opportunities, and suggested improvements.' },
+          { step: '04', title: 'Team alignment', desc: 'Guided the audit discussions, communicated findings, reviewed design work, and provided direction to designers and developers.' }
+        ],
+        auditFrameworkTable: [
+          { area: 'Information architecture', examine: 'Module relationships and hierarchy' },
+          { area: 'Navigation', examine: 'Ease of accessing different areas' },
+          { area: 'Usability', examine: 'Clarity of interface interactions' },
+          { area: 'Information hierarchy', examine: 'Priority and organisation of information' },
+          { area: 'Workflow continuity', examine: 'Transitions between tasks' },
+          { area: 'Consistency', examine: 'Repeated patterns and components' },
+          { area: 'Feedback', examine: 'System responses and status communication' }
+        ],
+        architectureModules: [
+          'Dashboard',
+          'Campaigns',
+          'Projects',
+          'Gifts',
+          'Products',
+          'CRM',
+          'References',
+          'Orders',
+          'Assembly',
+          'Packaging',
+          'Shipping',
+          'Settings'
+        ],
+        collaborationPoints: [
+          'Guided the UX audit and discussed findings with the team.',
+          'Reviewed other designers\' work and suggested improvements.',
+          'Guided developers and provided UX/UI direction.',
+          'Collaborated with designers and developers.',
+          'Contributed to design decisions across the application.'
+        ],
+        liveAppUrl: 'https://revereapplication.vercel.app',
+        liveScreenSequence: [
+          'Dashboard',
+          'Campaigns and Projects',
+          'Gifts and Products',
+          'CRM and References',
+          'Orders',
+          'Assembly and Packaging',
+          'Shipping'
+        ],
+        outcomeParagraph: 'My contribution supported the evaluation and design direction of a multi-module corporate gifting platform. Through UX reviews, recommendations, design guidance, and collaboration, I contributed to decisions across the application.',
+        reflectionParagraph: 'Revére helped me look at product design beyond individual screens. It required understanding how different modules connect, evaluating the user experience across workflows, communicating recommendations, and guiding a team towards a more cohesive product experience.'
+      },
+      {
+        id: 'openego',
+        num: '02',
+        title: 'OpenEgo',
+        subtitle: 'Building a Cohesive Fragrance Brand Through Design',
+        category: 'Branding & Packaging',
+        discipline: 'Brand Design · Packaging Design · Product Design · Art Direction · Visual Communication',
+        domain: 'Fragrance & Lifestyle Brand (FiniteLoop)',
+        summary: 'Developing and maintaining a cohesive visual identity across fragrance products, packaging, gifting experiences, photography art direction, campaigns, and digital touchpoints.',
+        tags: ['Brand Design', 'Packaging', 'Art Direction'],
+        img: 'https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=1200&q=80',
+        featured: true,
+        metaBadges: ['Company: FiniteLoop', 'Fragrance & Lifestyle'],
+        chapters: [
+          {
+            title: '01. Project Overview',
+            paragraphs: [
+              'OpenEgo is a fragrance and lifestyle brand under FiniteLoop. My work involved developing and maintaining a cohesive visual identity across its physical and digital brand experiences.',
+              'The project covered multiple aspects of brand development, including packaging design, product presentation, gifting experiences, creative direction, product photography and marketing communication. My approach focused on creating a consistent visual language that could translate across different product formats and brand touchpoints while maintaining a distinct and recognisable identity.'
+            ]
+          },
+          {
+            title: '02. Brand Visual Identity',
+            paragraphs: [
+              'Developing a consistent visual language was central to the project. My work focused on creating visual continuity across different brand applications through typography, colour, composition, graphic elements and layout systems. The objective was to ensure that every brand touchpoint felt connected, whether experienced through physical packaging, product photography or digital communication.'
+            ]
+          },
+          {
+            title: '03. Packaging Design',
+            paragraphs: [
+              'Packaging was a significant part of my contribution to OpenEgo. I worked across different packaging formats, developing label designs, stickers, packaging layouts and product presentation systems. The design process involved balancing brand consistency with the practical requirements of different packaging formats, dimensions and information layouts. The focus was on creating packaging that communicated the brand clearly while maintaining a cohesive visual identity across the range.'
+            ]
+          },
+          {
+            title: '04. Gifting Experience',
+            paragraphs: [
+              'I also worked on developing gifting concepts and packaging experiences under the theme: Grace, Gratitude & Grounding. The gifting experience was structured across four tiers: Basic, Pro, Premium and Exclusive. My work involved exploring packaging concepts, product arrangements, presentation styles and creative directions to create a unified gifting experience. The focus was on making the packaging an integral part of the experience rather than simply a container for products.'
+            ]
+          },
+          {
+            title: '05. Product Photography & Art Direction',
+            paragraphs: [
+              'I contributed to the visual planning and art direction of OpenEgo\'s product photography. This involved developing creative references, exploring compositions, planning product arrangements, selecting backgrounds and establishing visual directions for different campaigns. The objective was to present products through considered compositions that highlighted their packaging, form and overall brand aesthetic.'
+            ]
+          },
+          {
+            title: '06. Campaigns & Marketing Communication',
+            paragraphs: [
+              'My work also extended into digital marketing and seasonal brand communication. This included developing creative concepts, social media visuals, promotional assets, reel covers and campaign-specific product imagery. The creative work explored festive storytelling, gifting, seasonal themes and product-led communication while maintaining consistency with the brand\'s visual identity.'
+            ]
+          },
+          {
+            title: '07. Illustration & Visual Storytelling',
+            paragraphs: [
+              'I explored illustration as an additional medium for extending the brand\'s storytelling. The visual explorations included contemporary Indian watercolour illustrations, geometric folk-art-inspired compositions and Mohenjo-daro-inspired graphic styles. These directions brought together Indian cultural references, colour, geometry and visual storytelling for creative applications such as postcards, festive communication and gifting-related artwork.'
+            ]
+          },
+          {
+            title: '08. Digital Brand Experience',
+            paragraphs: [
+              'The project also involved digital brand communication and e-commerce presentation. My work included contributing to the visual presentation of the brand across digital touchpoints, ensuring consistency between physical packaging, product imagery and online communication.'
+            ]
+          },
+          {
+            title: '09. Design Approach',
+            paragraphs: [
+              'My approach to OpenEgo centred on treating the brand as a connected design ecosystem. Key considerations included:'
+            ],
+            bullets: [
+              'Creating visual consistency across different brand applications.',
+              'Establishing a recognisable packaging language.',
+              'Balancing functionality with aesthetics.',
+              'Maintaining clarity across different packaging formats.',
+              'Building thoughtful gifting experiences.',
+              'Connecting physical and digital brand communication.',
+              'Using photography and illustration to strengthen visual storytelling.'
+            ]
+          },
+          {
+            title: '10. Reflection',
+            paragraphs: [
+              'Working on OpenEgo allowed me to explore brand design beyond individual visual assets. The project brought together packaging, creative direction, product presentation, gifting and digital communication, giving me the opportunity to contribute to different aspects of a growing fragrance brand. It reflects my approach to multidisciplinary design: creating cohesive experiences by connecting visual identity, physical applications and storytelling.'
+            ]
+          }
+        ]
+      },
+      {
+        id: 'fitknees-app',
+        num: '03',
+        title: 'FitKnees / Fitmust: Mobile App Design',
+        subtitle: 'Designing an engaging mobile interface for exercise tracking, progress monitoring, and gamified activity',
+        category: 'Product Design',
+        discipline: 'Mobile App UI/UX Design · Interaction Design · Gamification · Visual Design System',
+        domain: 'Mobile Application : Designed Prototype',
+        summary: 'A standalone mobile UI/UX design project focused exclusively on screen architecture, exercise tracking, progress monitoring, and gamified engagement.',
+        tags: ['Mobile App UI/UX', 'Gamification', 'Exercise Tracking', 'Prototype'],
+        img: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80',
+        featured: true,
+        metaBadges: ['Mobile Application', 'Designed Prototype'],
+        projectInfo: [
+          { label: 'Project', value: 'FitKnees / Fitmust: Mobile App Design' },
+          { label: 'Discipline', value: 'Mobile App UI/UX & Visual Design' },
+          { label: 'Platform', value: 'Mobile Application' },
+          { label: 'Stage', value: 'Designed Prototype' }
+        ],
+        overviewParagraphs: [
+          'The FitKnees / Fitmust mobile application was designed as a dedicated digital companion for users engaging with exercise activity and progress monitoring. Focused exclusively on the mobile interface, this project centres on screen composition, interaction flows, visual hierarchy, and gamified progress presentation.',
+          'The primary purpose of the application is to give users a clear, approachable mobile interface where they can follow exercise sessions, review recorded progress, and stay engaged through visual feedback rather than static logs.'
+        ],
+        featuresList: [
+          { title: 'Exercise Activity Tracking', desc: 'Focused mobile screens for viewing, following, and recording exercise sessions.' },
+          { title: 'Progress Monitoring', desc: 'Structured visual summaries that make recorded activity easy to review over time.' },
+          { title: 'Gamification Layer', desc: 'Visual progression cues and interactive feedback states designed to make tracking more engaging.' },
+          { title: 'Structured Mobile Navigation', desc: 'Clear wayfinding connecting core tracking, progress, and overview screens without unnecessary depth.' }
+        ],
+        flowsDescription: 'The mobile navigation architecture organises core tasks into direct, low-friction flows so users can move comfortably between viewing an overview, tracking an active exercise session, and checking recorded progress.',
+        flowSteps: [
+          { step: '01', title: 'Home & Activity Overview', desc: 'Landing on a clear summary showing current activity status and direct entry into exercise tracking.' },
+          { step: '02', title: 'Exercise Session View', desc: 'Focused screen layout for following active exercise steps with minimal visual distraction.' },
+          { step: '03', title: 'Recording Activity', desc: 'Straightforward capture of completed exercise activity accompanied by immediate visual feedback.' },
+          { step: '04', title: 'Progress & Gamification', desc: 'Reviewing cumulative progress indicators and visual milestones to support continued engagement.' }
+        ],
+        trackingParagraphs: [
+          'Exercise tracking and progress monitoring sit at the centre of the mobile experience. The interface organises activity information into scannable visual blocks so users can immediately see what they are doing and what progress has been recorded.',
+          'Screen hierarchy prioritises active session cues and readable progress visualisations over dense text, helping users interpret their activity status comfortably on smaller viewports.'
+        ],
+        gamificationParagraphs: [
+          'Gamification was woven directly into the exercise tracking and progress-monitoring screens to make routine activity logging more rewarding and easier to follow.',
+          'Rather than separating engagement mechanics from activity data, visual progression indicators and feedback states work together to create a clear sense of forward momentum.'
+        ],
+        gamificationPoints: [
+          'Visible progression cues tied directly to recorded exercise activity.',
+          'Clear visual feedback states acknowledging completed sessions.',
+          'Scannable progress indicators designed for quick mobile check-ins.',
+          'Consistent integration of gamified elements within the core UI language.'
+        ],
+        keyScreens: [
+          { title: 'Home & Activity Overview', caption: 'Primary landing screen presenting current activity status and quick entry to exercise tracking.' },
+          { title: 'Exercise Tracking Interface', caption: 'Focused mobile layout for viewing and logging active exercise sessions.' },
+          { title: 'Progress Monitoring View', caption: 'Visual representation of recorded exercise activity and cumulative progress.' },
+          { title: 'Gamification & Milestones', caption: 'Visual progression elements and interactive feedback supporting continued engagement.' },
+          { title: 'Navigation & Secondary States', caption: 'Consistent navigation patterns, supporting views, and interactive transitions.' },
+          { title: 'Component & Interaction Detail', caption: 'Close-up of cards, progress indicators, controls, and screen hierarchy.' }
+        ],
+        designSystemNote: 'The visual design system establishes consistent typography, colour usage, spacing, and reusable interface components across the mobile application prototype. Insert the verified colour swatches, type scale, and component sheets from the original app files below.',
+        outcomeParagraphs: [
+          'The mobile application reached the designed prototype stage, bringing together navigation flows, exercise tracking screens, progress visualisations, and gamification elements within one consistent mobile UI system.',
+          'As a standalone mobile UI/UX project, it highlights how clear visual hierarchy and thoughtful interaction design can make activity tracking approachable and engaging.'
+        ]
+      },
+      {
+        id: 'fitknees-brand',
+        num: '04',
+        title: 'FitKnees / Fitmust: Brand & Product Design',
+        subtitle: 'Unifying web presence, packaging, visual communication, physical product design, and instructional stop-motion',
+        category: 'Branding & Packaging',
+        discipline: 'Website Design · Packaging Design · Graphic Design · Physical Product Design · Instructional Stop-Motion',
+        domain: 'Brand & Product Ecosystem : Designed Prototype',
+        summary: 'A multidisciplinary brand and product project uniting website design, packaging, graphic communication, physical product design, and instructional stop-motion into one cohesive experience.',
+        tags: ['Website Design', 'Packaging', 'Graphic Design', 'Physical Product', 'Stop-Motion'],
+        img: 'https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&w=1200&q=80',
+        featured: true,
+        metaBadges: ['Brand & Product Design', 'Multidisciplinary Ecosystem'],
+        projectInfo: [
+          { label: 'Project', value: 'FitKnees / Fitmust: Brand & Product Design' },
+          { label: 'Scope', value: 'Website, Packaging, Graphics, Physical Product & Stop-Motion' },
+          { label: 'Format', value: 'Web, Print, Physical Prototype & Motion' },
+          { label: 'Stage', value: 'Designed Prototype & Visual Deliverables' }
+        ],
+        overviewParagraphs: [
+          'Separate from the standalone mobile application, this project brings together all remaining brand, web, graphic, physical, and instructional design work created for FitKnees / Fitmust.',
+          'A product experience extends across every touchpoint where someone discovers, receives, learns about, and handles the product. By designing the website, packaging, graphic communication, physical product form, and instructional stop-motion together, each output reinforces one recognisable visual language and cohesive brand world.'
+        ],
+        workstreams: [
+          {
+            id: 'fkb-website',
+            num: '02',
+            eyebrow: 'Web Touchpoint',
+            title: 'Website Design',
+            intro: 'The website established the digital brand presence for FitKnees / Fitmust on the web, translating its visual identity into structured page compositions, clear typography, and scannable product communication.',
+            decisions: [
+              'Structured page architecture and section pacing to introduce the product clearly.',
+              'Typography hierarchy and graphic accents aligned with the broader brand language.',
+              'Responsive layout considerations adapting compositions across desktop and smaller viewports.'
+            ],
+            slots: [
+              { label: 'Website Visual 01', title: 'Homepage & Hero Composition', detail: 'Primary landing layout and editorial hierarchy' },
+              { label: 'Website Visual 02', title: 'Product Sections & Responsive Views', detail: 'Content structure and viewport adaptations' }
+            ]
+          },
+          {
+            id: 'fkb-packaging',
+            num: '03',
+            eyebrow: 'Physical Presentation',
+            title: 'Packaging Design',
+            intro: 'Packaging was approached not simply as an outer container, but as an active part of how FitKnees / Fitmust is introduced, understood, and experienced in hand.',
+            decisions: [
+              'Visual direction and panel composition balancing brand recognition with practical layout requirements.',
+              'Clear information hierarchy across packaging faces for immediate product communication.',
+              'Artwork detailing, structural alignment, and physical presentation mockups.'
+            ],
+            slots: [
+              { label: 'Packaging Visual 01', title: 'Primary Packaging Concept & Mockup', detail: 'Front-facing structure and brand presentation' },
+              { label: 'Packaging Visual 02', title: 'Panel Layout & Artwork Details', detail: 'Typography placement and graphic detailing' }
+            ]
+          },
+          {
+            id: 'fkb-graphic',
+            num: '04',
+            eyebrow: 'Visual Communication',
+            title: 'Graphic Design & Visual Communication',
+            intro: 'Graphic design served as the connective visual thread across FitKnees / Fitmust, creating a consistent visual vocabulary applied across product-related assets and supporting communication materials.',
+            decisions: [
+              'Repeatable graphic elements, colour pairings, and layout principles across static formats.',
+              'Product-related visual assets designed for clarity and immediate brand recognition.',
+              'Cohesive visual communication linking web layouts, printed surfaces, and motion frames.'
+            ],
+            slots: [
+              { label: 'Graphic Visual 01', title: 'Core Graphic System & Visual Explorations', detail: 'Visual motifs, colour balance, and layout direction' },
+              { label: 'Graphic Visual 02', title: 'Communication Materials & Brand Assets', detail: 'Product-related graphics and supporting applications' }
+            ]
+          },
+          {
+            id: 'fkb-physical',
+            num: '05',
+            eyebrow: 'Industrial & Form Context',
+            title: 'Physical Product Design',
+            intro: 'The physical product design work examined the relationship between form, practical usability, and how users physically handle and interact with the product.',
+            decisions: [
+              'Reviewing existing product context alongside functional and ergonomic considerations.',
+              'Exploring form iterations and physical interaction details for approachable everyday use.',
+              'Refining design details toward a cohesive physical prototype.'
+            ],
+            slots: [
+              { label: 'Physical Visual 01', title: 'Concept & Form Explorations', detail: 'Product context, form studies, and functional refinements' },
+              { label: 'Physical Visual 02', title: 'Physical Product Prototype', detail: 'Prototype documentation and interaction views' }
+            ]
+          },
+          {
+            id: 'fkb-stopmotion',
+            num: '06',
+            eyebrow: 'Motion & Demonstration',
+            title: 'Instructional Stop-Motion Content',
+            intro: 'To help users understand product usage without relying on dense written manuals, the project explored instructional stop-motion content that demonstrates interaction through visual movement.',
+            decisions: [
+              'Breaking product usage into clear, step-by-step visual sequences and storyboards.',
+              'Staged product demonstrations framed for clarity and visual continuity.',
+              'Assembling stop-motion frames into an engaging instructional communication piece.'
+            ],
+            slots: [
+              { label: 'Motion Visual 01', title: 'Instructional Storyboard & Sequence', detail: 'Step-by-step visual planning frames' },
+              { label: 'Motion Visual 02', title: 'Stop-Motion Frames & Video Preview', detail: 'Product usage demonstration stills and final motion output' }
+            ]
+          }
+        ],
+        ecosystemParagraphs: [
+          'Approaching these five workstreams within a single brand and product initiative ensured that every physical and visual touchpoint spoke the same language. The website introduces the brand online, graphic design establishes visual continuity, packaging frames the unboxing moment, the physical product delivers tactile usability, and stop-motion content demonstrates usage clearly.',
+          'Together, these outputs illustrate a cohesive multidisciplinary design practice spanning web, print, physical form, and motion storytelling.'
+        ],
+        finalOutputs: [
+          { area: 'Website Design', items: 'Homepage layouts, content section compositions, and responsive web screens.' },
+          { area: 'Packaging Design', items: 'Packaging concepts, panel information hierarchy, artwork detailing, and mockups.' },
+          { area: 'Graphic Design', items: 'Core graphic language, visual communication materials, and product-related assets.' },
+          { area: 'Physical Product Design', items: 'Form explorations, usability refinements, and physical prototype visuals.' },
+          { area: 'Instructional Stop-Motion', items: 'Instructional storyboards, staged demonstration frames, and stop-motion video output.' }
+        ]
+      },
+      {
+        id: 'artabled',
+        num: '05',
+        title: 'ArtAbled',
+        subtitle: 'An inclusive visual identity for artists with disabilities',
+        category: 'Branding & Packaging',
+        discipline: 'Brand Identity · Visual Communication · Graphic Design',
+        domain: 'Inclusive Arts Organisation : Bangalore',
+        summary: 'ArtAbled is an organisation that creates a platform for artists with disabilities to engage, express and explore their creative capabilities through an inclusive, expressive brand identity.',
+        tags: ['Brand Identity', 'Visual Communication', 'Graphic Design'],
+        img: 'https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=1200&q=80',
+        featured: true,
+        metaBadges: ['Brand Identity · Visual Communication · Graphic Design', 'Bangalore : Launched Jan 2021'],
+        introText: 'ArtAbled is an organisation that creates a platform for artists with disabilities to engage, express and explore their creative capabilities. The identity was developed to represent its vision of an inclusive and supportive creative community, where artistic expression and recognition are accessible to everyone.',
+        aboutText: 'ArtAbled was launched in Bangalore in January 2021 during the pandemic. The organisation aims to provide artists with disabilities a platform to communicate their ideas and feelings through art, showcase their creative abilities, gain recognition and access professional opportunities.',
+        brandDirection: {
+          mission: 'To enhance people\'s lives through art, inspiration, creativity and self-expression, while advancing the rights and opportunities of people with disabilities and/or who are Deaf to develop and sustain professional careers in the arts.',
+          vision: 'To increase public recognition of the richness and diversity of differently abled arts and culture.',
+          personality: ['Empowering', 'Capable', 'Diligent', 'Hardworking', 'Motivated'],
+          positioning: 'ArtAbled provides a platform for artists with disabilities to showcase their talents, sell digital products, express their ideas and gain recognition within a supportive creative community.'
+        },
+        logoExplanation: 'The capital A emphasises art and artists, while the calligraphic lowercase a draws inspiration from the word able and represents the creative character of the identity.',
+        colourPaletteNote: 'The brand palette was inspired by the Disability Pride Flag and its representation of the diversity of disability experiences.',
+        colourPalette: [
+          { name: 'Rose', hex: '#CF7180', textLight: true },
+          { name: 'Yellow', hex: '#EDE176', textLight: false },
+          { name: 'Light Grey', hex: '#E9E9E9', textLight: false },
+          { name: 'Blue', hex: '#7BC3E2', textLight: false },
+          { name: 'Green', hex: '#39B07D', textLight: true },
+          { name: 'Black', hex: '#000000', textLight: true }
+        ],
+        photographyPoints: [
+          'Well-lit product photography.',
+          'Clear focus on the product.',
+          'Minimal human presence.',
+          'Product imagery that stands apart from the rest of the visual composition.'
+        ],
+        brandApplications: [
+          { title: 'Visiting Cards', detail: 'Primary identity lockup & contact typography', aspect: 'aspect-[16/10]' },
+          { title: 'Letterheads & Stationery', detail: 'Editorial correspondence layout & brand grid', aspect: 'aspect-[16/10]' },
+          { title: 'T-Shirts', detail: 'Logo mark & graphic pattern apparel application', aspect: 'aspect-[16/10]' },
+          { title: 'Notebooks', detail: 'Cover composition & colourway explorations', aspect: 'aspect-[16/10]' },
+          { title: 'Tote Bags', detail: 'Expressive everyday merchandise & pattern print', aspect: 'aspect-[16/10]' },
+          { title: 'Packaging & Brand Collateral', detail: 'Tags, sleeves & printed collateral system', aspect: 'aspect-[16/10]' }
+        ]
+      },
+      {
+        id: 'gandhigram',
+        num: '06',
+        title: 'Gandhigram',
+        subtitle: 'Bringing rural heritage and traditional Indian medicine into a contemporary visual identity',
+        category: 'Branding & Packaging',
+        discipline: 'Brand Identity · Rebranding · Packaging Design · Visual Communication',
+        domain: 'Brand Identity · Rebranding · Packaging Design',
+        summary: 'A cohesive visual identity and rebranding system for Gandhigram and Lakshmi Seva Sangham, uniting rural heritage, Sirumalai Hills inspiration, bilingual typography, minimal illustrations, and packaging direction.',
+        tags: ['Brand Identity', 'Rebranding', 'Packaging Design', 'Visual Communication'],
+        img: 'https://placehold.co/1200x750/E8E4DC/1E293B?text=Gandhigram+Brand+Identity',
+        featured: true,
+        metaBadges: ['Brand Identity · Rebranding · Packaging Design', 'Lakshmi Seva Sangham (LSS)'],
+        overviewParagraphs: [
+          'Gandhigram\'s identity is rooted in a legacy of rural development, self-reliance and traditional Indian medicine. Through its association with Lakshmi Seva Sangham, the organisation carries forward a long-standing commitment to making Siddha and Ayurvedic preparations accessible while supporting rural livelihoods.',
+          'The project focused on developing a cohesive visual identity that brings this heritage into a contemporary context. The objective was to create a brand language that feels authentic, approachable and relevant to modern audiences without losing its cultural roots.'
+        ],
+        backgroundValues: [
+          {
+            title: 'Lakshmi Seva Sangham (LSS)',
+            desc: 'A traditional Siddha and Ayurvedic medicine manufacturer associated with Gandhigram, dedicated to accessible traditional preparations.'
+          },
+          {
+            title: 'Rural Livelihoods & Self-Reliance',
+            desc: 'Rooted in Gandhian values, community-led participation, and sustained rural development.'
+          },
+          {
+            title: 'Contemporary Heritage',
+            desc: 'Translating long-standing cultural roots into an approachable, clear, and modern visual language.'
+          }
+        ],
+        inspirationText: 'The visual direction takes inspiration from the Sirumalai Hills and the three rivers flowing through the landscape. These natural forms became the foundation for the brand\'s graphic language, influencing its illustrations, colours and overall visual character.',
+        inspirationElements: [
+          'The Sirumalai Hills framing the regional landscape.',
+          'The three rivers flowing through the terrain.',
+          'Nature, traditional medicine, and rural heritage.',
+          'Gandhian values, self-reliance, and community empowerment.'
+        ],
+        identityIntro: 'The identity combines a flexible logo system, an earthy colour palette and a bilingual typographic approach. Rather than relying on decorative traditional references, the design uses simplified forms, restrained illustrations and a consistent graphic language to communicate the brand\'s values.',
+        typographySystem: [
+          {
+            role: 'English Typography',
+            family: 'Helvetica Neue',
+            desc: 'Provides clarity, neutrality, and structural consistency across English brand communication, packaging information, and collateral.'
+          },
+          {
+            role: 'Tamil Typography',
+            family: 'Lohit Tamil',
+            desc: 'Supports regional relevance, cultural authenticity, and everyday accessibility across bilingual communication and product touchpoints.'
+          }
+        ],
+        illustrationIntro: 'Minimal line illustrations of women, mountains, and flowing rivers bring together the organisation\'s community-led philosophy and its deep connection to the surrounding natural landscape.',
+        packagingIntro: 'The visual system extends across product label concepts and packaging direction. The label explorations combine different illustration motifs and colour pairings while preserving a consistent, recognisable brand language across preparations.',
+        applicationsList: [
+          { title: 'Letterhead & Stationery', detail: 'Official correspondence layouts, visiting cards, and print stationery from the brand book' },
+          { title: 'Merchandise', detail: 'Physical brand merchandise extending the logo, earthy palette, and illustration motifs' },
+          { title: 'Digital Brand Applications', detail: 'Everyday digital communication templates and visual brand touchpoints' }
+        ],
+        designApproach: 'The project brings together heritage, nature and contemporary visual communication to create a recognisable identity system. Rather than relying on decorative traditional references, the design uses simplified forms, restrained illustrations and a consistent graphic language to communicate the brand\'s values.',
+        deliverables: 'Brand identity, logo variations and guidelines, colour system, typography, illustration style, product label concepts, packaging direction, stationery, merchandise and digital brand applications.'
+      },
+      {
+        id: 'aaptam',
+        num: '07',
+        title: 'Aaptam Foods',
+        subtitle: 'Packaging Design and Product Communication Across Two Product Ranges: MillSip and MomVita',
+        category: 'Branding & Packaging',
+        discipline: 'Packaging Design · Product Communication · Visual Design · Art Direction',
+        domain: 'Packaging Design · Product Communication',
+        summary: 'Developing packaging and visual communication for a food brand, across two product ranges: MillSip and MomVita.',
+        tags: ['Packaging Design', 'Product Communication', 'Visual Design', 'Art Direction'],
+        img: 'https://placehold.co/1200x750/EFECE6/1E293B?text=Aaptam+Foods+%3A+MillSip+%26+MomVita',
+        featured: false,
+        metaBadges: ['Packaging Design · Product Communication', 'MillSip & MomVita'],
+        overviewParagraphs: [
+          'Aaptam Foods is a food brand built around traditional Indian ingredients and convenient nutrition products.',
+          'The project explores packaging and product communication for two product ranges: MillSip, an instant millet and rajgira wellness drink, and MomVita, a wellness nutrition drink for new mothers.',
+          'The design direction brings together ingredient-led visuals, clear product information, preparation instructions and product benefits. The packaging uses food imagery, natural ingredients and distinct visual treatments to communicate the identity and purpose of each product.',
+          'The objective of the design presentation is to make the products visually appealing while communicating their ingredients, purpose and preparation clearly.'
+        ],
+        productRanges: [
+          {
+            num: '01',
+            name: 'MillSip',
+            productType: 'Instant Millet & Rajgira Wellness Drink',
+            netQuantity: '250 gm',
+            ingredients: [
+              'Sprouted Ragi',
+              'Sprouted Jowar',
+              'Rajgira',
+              'Vegetables',
+              'Herbs and Spices'
+            ],
+            communication: [
+              'Product name and description',
+              'Ingredient information',
+              'Benefit icons and product claims shown in the original artwork',
+              'Net quantity: 250 gm',
+              'Preparation instructions'
+            ],
+            focusNote: 'The packaging and supporting visuals communicate everyday convenience alongside the traditional millet, vegetable, herb and spice ingredients used in the product.'
+          },
+          {
+            num: '02',
+            name: 'MomVita',
+            productType: 'Wellness Nutrition Drink for New Mothers',
+            netQuantity: '250 gm',
+            ingredients: [
+              'Ragi',
+              'Jowar',
+              'Rajgira',
+              'Vegetables',
+              'Shatavari',
+              'Traditional Herbs'
+            ],
+            communication: [
+              'Product name and description',
+              'Ingredient information',
+              'Nutrition and benefit icons shown in the original artwork',
+              'Net quantity: 250 gm',
+              'A mother-and-baby illustration on the packaging'
+            ],
+            focusNote: 'The visual presentation communicates the product\'s intended audience and its ingredient-led positioning, anchored by the mother-and-baby illustration on the pack.'
+          }
+        ],
+        millsipPrepSteps: [
+          { step: '01', text: 'Add 2 teaspoons (14 g) of powder.' },
+          { step: '02', text: 'Add 125 ml hot water.' },
+          { step: '03', text: 'Stir.' },
+          { step: '04', text: 'Let it stand for 2–3 minutes.' }
+        ]
+      },
+      {
+        id: 'dunzo',
+        num: '08',
+        title: 'Doing the Undun: Dunzo',
+        subtitle: 'Exploring flexible multi-destination and multi-store delivery experiences within Dunzo',
+        category: 'Product Design',
+        discipline: 'UI/UX Design · Product Design · Interaction Design · Digital Product Experience',
+        domain: 'Brand: Dunzo · Product Experience Exploration',
+        summary: 'Exploring two interconnected delivery concepts within Dunzo: One-to-Many (one pickup, multiple destinations) and Many-to-One (multiple stores, one consolidated ordering experience).',
+        tags: ['UI/UX Design', 'Product Design', 'Interaction Design', 'Digital Product Experience'],
+        img: 'https://images.unsplash.com/photo-1526367790999-0150786686a2?auto=format&fit=crop&w=1200&q=80',
+        featured: true,
+        metaBadges: ['Brand: Dunzo', 'UI/UX Design / Product Experience', 'Concept Exploration'],
+        introText: 'Doing the Undun explores how everyday delivery experiences can become more flexible. The project investigates two interconnected challenges: sending multiple packages to different destinations and ordering products from multiple stores in one go. Through new interaction flows and interface concepts, it explores ways to reduce repetitive ordering and make complex delivery requirements easier to manage.',
+        centralChallenge: 'How might a delivery platform support users who need to send multiple packages to different destinations or order specific products from multiple stores without having to repeat the same ordering process?',
+        overviewBehaviours: [
+          'Send homemade food to several people.',
+          'Fulfil multiple small-business orders.',
+          'Arrange several deliveries from one pickup.',
+          'Purchase groceries and essentials from different stores.',
+          'Search for multiple products at once.',
+          'Manage shopping requirements without placing several individual orders.'
+        ],
+        doubleDiamond: [
+          {
+            phase: '01 / Discover',
+            title: 'Discover',
+            desc: 'Understand multiple-order behaviours, delivery needs, and existing product experiences.'
+          },
+          {
+            phase: '02 / Define',
+            title: 'Define',
+            desc: 'Identify two central problem areas: multiple delivery destinations, and multiple stores and product requirements.'
+          },
+          {
+            phase: '03 / Develop',
+            title: 'Develop',
+            desc: 'Explore use cases, user stories, interaction flows, map-based delivery, and multi-item search.'
+          },
+          {
+            phase: '04 / Deliver',
+            title: 'Deliver',
+            desc: 'Develop proposed screens, interface annotations, design-system elements, and operational constraints.'
+          }
+        ],
+        competitors: ['Blinkit', 'BigBasket', 'Zepto', 'Swiggy Genie'],
+        userStoryGroups: [
+          {
+            group: 'Multi-order',
+            subtitle: 'Courier & Multi-Store Ordering',
+            stories: [
+              {
+                context: 'For Courier',
+                quote: 'As a user, I would like to be able to sometimes send multiple courier packages like food to multiple places, so that I don\'t need to place separate pick-up orders.'
+              },
+              {
+                context: 'For Stores',
+                quote: 'As a user, I would like to be able to order different specific items from two or more specific stores in one go, so that I don\'t need to place several separate orders.'
+              }
+            ]
+          },
+          {
+            group: 'Lists and ordering experience',
+            subtitle: 'Search, Discovery & Post-Order Flexibility',
+            stories: [
+              {
+                context: 'For Stores',
+                quote: 'As a user, I would like to be able to search for multiple items at the same time so that I can type it out in one go and not have to do it individually.'
+              },
+              {
+                context: 'For Stores',
+                quote: 'As a user, I would like to be able to receive assistive suggestions when adding items so that I can order the right thing and possibly explore alternatives.'
+              },
+              {
+                context: 'For Any Store',
+                quote: 'As a user, I would like to be able to add and/or edit list items after I\'ve placed the order, so that I do not need to engage in a back-and-forth chat with the Delivery Partner.'
+              }
+            ]
+          },
+          {
+            group: 'Delivery-partner experience',
+            subtitle: 'Operational Efficiency & Return Routing',
+            stories: [
+              {
+                context: 'For Delivery Partners',
+                quote: 'As a delivery partner, I would like to be able to receive quicker confirmations to bills and photos when doing an Any Store Purchase task, so that I can save time.'
+              },
+              {
+                context: 'For Delivery Partners',
+                quote: 'As a delivery partner, I would like to be able to receive deliveries while going back to my Zone after a long-distance delivery so that I can utilize the long travel time and fuel.'
+              }
+            ]
+          }
+        ],
+        oneToManyScenarios: [
+          'Home food deliveries.',
+          'Small-business owners starting out.',
+          'COVID-care packages.',
+          'Other multi-recipient delivery requirements.'
+        ],
+        oneToManyFlow: [
+          'Open Send Package.',
+          'Select package contents.',
+          'Select pickup point.',
+          'Add delivery point.',
+          'Add additional delivery points.',
+          'Review all locations on the map.',
+          'Add delivery instructions.',
+          'Capture individual delivery photographs where needed.',
+          'Review payment details.'
+        ],
+        oneToManyDecisions: [
+          'A numbered step-based progress indicator.',
+          'Separate pickup and delivery-point fields.',
+          'Multiple delivery addresses.',
+          'Map-based location previews.',
+          'Add Another Delivery Point action.',
+          'Edit Address functionality.',
+          'Use Current Location functionality.',
+          'Search Location through Map.',
+          'Individual order photographs for clarity.',
+          'Delivery instructions.',
+          'No Contact Delivery and OTP Verification options.'
+        ],
+        manyToOneScenarios: [
+          'Food delivery.',
+          'Synchronous multi-need immediate deliveries.',
+          'Lockdown chefs looking for rarer items.',
+          'Shopping requirements across multiple categories.'
+        ],
+        manyToOneFlow: [
+          'Open the multi-item search interface.',
+          'Type several item names separated by commas or paste a list.',
+          'Search for the items together.',
+          'Explore the matching products and stores.',
+          'Add selected products to the cart.',
+          'Review suggestions and possible alternatives.',
+          'Proceed with the consolidated selection.'
+        ],
+        manyToOneDecisions: [
+          'Search field designed for multiple product names.',
+          'Comma-separated item entry.',
+          'Copy-paste shopping lists.',
+          'Product discovery across categories.',
+          'Store-specific product results.',
+          'Add-to-cart interaction.',
+          'Suggestions and alternatives.',
+          'Store limit information (communicating a maximum of three stores at a time).'
+        ],
+        additionalConsiderations: [
+          {
+            title: 'List editing',
+            desc: 'Users should be able to add or edit list items after placing an order, reducing the need for back-and-forth communication with the delivery partner.'
+          },
+          {
+            title: 'Delivery-partner confirmations',
+            desc: 'Explore quicker confirmation of bills and photographs during Any Store Purchase tasks.'
+          },
+          {
+            title: 'Return-zone deliveries',
+            desc: 'Explore the possibility of assigning deliveries to delivery partners who are returning to their Zone after a long-distance delivery.'
+          }
+        ],
+        designSystemColours: [
+          { hex: '#00FFA4', textLight: false },
+          { hex: '#4BAEF8', textLight: false },
+          { hex: '#1E293F', textLight: true },
+          { hex: '#464646', textLight: true },
+          { hex: '#FFF06C', textLight: false },
+          { hex: '#6B79FF', textLight: true },
+          { hex: '#B172FF', textLight: true },
+          { hex: '#FF6E70', textLight: true },
+          { hex: '#C4C4C4', textLight: false }
+        ],
+        designSystemType: [
+          { family: 'Montserrat', weights: 'Light, Regular, Medium, Semi Bold, Bold, Extra Bold' },
+          { family: 'Poppins', weights: 'Regular, Medium, Semi Bold, Bold, Extra Bold' },
+          { family: 'Avenir', weights: 'Regular, Medium' }
+        ],
+        designSystemIcons: [
+          { name: 'Store & Building', icon: 'store' },
+          { name: 'Close', icon: 'x' },
+          { name: 'Information', icon: 'info' },
+          { name: 'Remove', icon: 'trash-2' },
+          { name: 'Navigation', icon: 'navigation' },
+          { name: 'Search', icon: 'search' },
+          { name: 'Quantity Controls', icon: 'plus-circle' }
+        ],
+        showcaseScreens: [
+          {
+            badge: 'Existing Screen',
+            title: 'Existing Send Package Screen',
+            caption: 'Baseline single-pickup, single-destination courier flow used as the reference point before introducing multi-stop controls.'
+          },
+          {
+            badge: 'Proposed Concept',
+            title: 'Proposed One-to-Many Flow',
+            caption: 'Step-based progress indicator separating package contents, pickup selection, multiple delivery points, and payment review.'
+          },
+          {
+            badge: 'Proposed Concept',
+            title: 'Multiple Delivery Points on a Map',
+            caption: 'Map-based preview displaying one pickup anchor alongside up to four distinct delivery stops for spatial clarity.'
+          },
+          {
+            badge: 'Proposed Concept',
+            title: 'Add Another Delivery Point Interaction',
+            caption: 'Inline action enabling users to append, edit, or search additional drop addresses without restarting the booking.'
+          },
+          {
+            badge: 'Proposed Concept',
+            title: 'Individual Delivery Photo Interaction',
+            caption: 'Per-stop photograph capture and delivery instructions (with No Contact Delivery and OTP Verification) to prevent package mix-ups.'
+          },
+          {
+            badge: 'Proposed Concept',
+            title: 'Many-to-One Search Concept',
+            caption: 'Multi-item search bar supporting comma-separated product queries and pasted shopping lists in a single pass.'
+          },
+          {
+            badge: 'Proposed Concept',
+            title: 'Multi-Item Product Listing',
+            caption: 'Consolidated store-specific results with add-to-cart controls, assistive alternatives, and clear messaging for the three-store limit.'
+          },
+          {
+            badge: 'Visual Foundation',
+            title: 'Design System Sheet',
+            caption: 'Documented colour palette, typography scales, purple-to-blue gradient tokens, and Material Design-style interface iconography.'
+          }
+        ],
+        reflectionTakeaways: [
+          'Supporting more complex user requirements.',
+          'Reducing repetitive ordering steps.',
+          'Making multi-destination delivery easier to understand.',
+          'Simplifying the discovery of products across stores.',
+          'Considering delivery-partner requirements.',
+          'Balancing interface convenience with operational constraints.'
+        ]
+      }
+    ];
+
+    // =====================================================================
+    // CLIENT-SIDE PAGE ROUTER (HOME, WORK, ABOUT, PROJECT)
+    // =====================================================================
+    function navigateTo(viewName) {
+      const views = ['home', 'work', 'about', 'project'];
+      const targetView = views.includes(viewName) ? viewName : 'home';
+
+      views.forEach(view => {
+        const sectionEl = document.getElementById('view-' + view);
+        if (sectionEl) {
+          sectionEl.classList.toggle('hidden', view !== targetView);
+        }
+      });
+
+      // Keep Work pill highlighted when viewing an individual project page
+      const activeNav = targetView === 'project' ? 'work' : targetView;
+      const navIds = ['home', 'work', 'about'];
+      const activeClasses = 'liquid-active-pill type-nav min-h-[44px] px-3.5 sm:px-5 rounded-full uppercase transition-all duration-200 text-ink flex items-center gap-1.5 sm:gap-2 whitespace-nowrap';
+      const inactiveClasses = 'type-nav min-h-[44px] px-3.5 sm:px-5 rounded-full uppercase transition-all duration-200 text-slate-600 hover:text-ink flex items-center gap-1.5 sm:gap-2 whitespace-nowrap';
+
+      navIds.forEach(id => {
+        const btn = document.getElementById('nav-btn-' + id);
+        if (btn) {
+          btn.className = id === activeNav ? activeClasses : inactiveClasses;
+        }
+      });
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      if (window.lucide) lucide.createIcons();
+    }
+
+    // =====================================================================
+    // EDITORIAL PROJECT CARD BUILDER & GRID RENDERERS
+    // =====================================================================
+    function createEditorialProjectItem(project, isFeaturedWide = false) {
+      const spanClass = isFeaturedWide ? 'md:col-span-2' : '';
+      const aspectClass = isFeaturedWide ? 'aspect-[16/10] sm:aspect-[21/10]' : 'aspect-[16/10]';
+
+      return `
+        <article
+          role="button"
+          tabindex="0"
+          onclick="openProjectPage('${project.id}')"
+          onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectPage('${project.id}');}"
+          class="editorial-project group space-y-5 ${spanClass}"
+        >
+          <div class="media-frame ${aspectClass}">
+            <img
+              src="${project.img}"
+              alt="${project.title}"
+              loading="lazy"
+              onerror="this.src='https://placehold.co/1200x750/E2ECF5/1E293B?text=${encodeURIComponent(project.title)}'"
+            />
+          </div>
+
+          <div class="space-y-2.5 pt-1">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="type-meta uppercase text-[#5B3CC4]">${project.num} / ${project.category}</span>
+              <span class="type-meta text-slate-500">${project.domain}</span>
+            </div>
+
+            <h3 class="type-section text-slate-900 group-hover:text-[#5B3CC4] transition-colors">
+              ${project.title}
+            </h3>
+
+            <p class="type-desc max-w-3xl">
+              ${project.summary}
+            </p>
+
+            <div class="pt-1 inline-flex items-center gap-2 type-btn uppercase text-slate-900 group-hover:text-[#5B3CC4] transition-colors">
+              <span>View Project</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 transition-transform group-hover:translate-x-1" aria-hidden="true"></i>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderProjectGrids() {
+      const homeGrid = document.getElementById('home-featured-grid');
+      if (homeGrid) {
+        const topThree = MAIN_PROJECTS.slice(0, 3);
+        homeGrid.innerHTML = topThree
+          .map((project, index) => createEditorialProjectItem(project, index === 0))
+          .join('');
+      }
+
+      const workGrid = document.getElementById('work-main-grid');
+      if (workGrid) {
+        workGrid.innerHTML = MAIN_PROJECTS
+          .map((project, index) => createEditorialProjectItem(project, index === 0))
+          .join('');
+      }
+
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function filterWorkArchive(category) {
+      const workGrid = document.getElementById('work-main-grid');
+      if (!workGrid) return;
+
+      const filtered = category === 'all'
+        ? MAIN_PROJECTS
+        : MAIN_PROJECTS.filter(p => p.category === category);
+
+      workGrid.innerHTML = filtered
+        .map((project, index) => createEditorialProjectItem(project, index === 0 && filtered.length % 2 === 1))
+        .join('');
+
+      const filterKeys = ['all', 'Product Design', 'Branding & Packaging'];
+      const activeStyle = 'type-btn min-h-[44px] px-5 py-2.5 rounded-full bg-slate-900 text-white transition-colors';
+      const inactiveStyle = 'type-btn min-h-[44px] px-5 py-2.5 rounded-full bg-white/80 border border-[#D4E4F2] text-slate-700 hover:text-slate-900 hover:bg-white transition-colors';
+
+      filterKeys.forEach(key => {
+        const btn = document.getElementById('wfilter-' + key);
+        if (btn) {
+          btn.className = key === category ? activeStyle : inactiveStyle;
+        }
+      });
+
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function renderSuggestedProjects(currentId) {
+      const container = document.getElementById('suggested-projects-grid');
+      if (!container) return;
+
+      const currentIdx = MAIN_PROJECTS.findIndex(p => p.id === currentId);
+      const suggestions = [];
+      for (let i = 1; i <= 3; i++) {
+        suggestions.push(MAIN_PROJECTS[(currentIdx + i) % MAIN_PROJECTS.length]);
+      }
+
+      container.innerHTML = suggestions.map(project => `
+        <article
+          role="button"
+          tabindex="0"
+          onclick="openProjectPage('${project.id}')"
+          onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectPage('${project.id}');}"
+          class="editorial-project group space-y-4"
+        >
+          <div class="media-frame aspect-[16/10]">
+            <img
+              src="${project.img}"
+              alt="${project.title}"
+              loading="lazy"
+              onerror="this.src='https://placehold.co/800x500/E2ECF5/1E293B?text=${encodeURIComponent(project.title)}'"
+            />
+          </div>
+          <div class="space-y-1.5">
+            <span class="type-meta uppercase text-[#5B3CC4] block">${project.num} / ${project.category}</span>
+            <h3 class="type-subheading text-slate-900 group-hover:text-[#5B3CC4] transition-colors">${project.title}</h3>
+            <p class="type-desc line-clamp-2">${project.summary}</p>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    // =====================================================================
+    // FULL-PAGE PROJECT DETAIL RENDERER (ALL 8 PROJECTS)
+    // =====================================================================
+    function openProjectPage(projectId) {
+      const project = MAIN_PROJECTS.find(p => p.id === projectId);
+      const container = document.getElementById('project-page-content');
+      if (!project || !container) return;
+
+      let html = '';
+
+      if (project.id === 'revere') {
+        html = `
+          <header class="space-y-8 max-w-4xl">
+            <div class="flex flex-wrap items-center gap-3">
+              ${project.metaBadges.map(b => `<span class="type-meta uppercase px-3.5 py-1.5 rounded-full bg-white/85 border border-[#D4E4F2] text-slate-700">${b}</span>`).join('')}
+            </div>
+            <div class="space-y-4">
+              <span class="type-meta uppercase text-[#5B3CC4] block">${project.discipline}</span>
+              <h1 class="type-page-title text-slate-900">${project.title}</h1>
+              <p class="type-section italic text-[#5B3CC4]">${project.subtitle}</p>
+            </div>
+          </header>
+
+          <div class="aspect-[16/9] w-full overflow-hidden bg-[#E2ECF5]">
+            <img src="${project.img}" alt="${project.title}" class="w-full h-full object-cover" />
+          </div>
+
+          <section class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+            <div class="lg:col-span-7 space-y-5">
+              <span class="type-meta uppercase text-[#5B3CC4] block">01 / Project Overview</span>
+              <h2 class="type-section text-slate-900">Bringing Gifting Operations Together</h2>
+              ${project.overviewParagraphs.map(p => `<p class="type-body">${p}</p>`).join('')}
+              <div class="pt-4 space-y-2">
+                <span class="type-meta uppercase text-[#5B3CC4] block">My Contribution</span>
+                <p class="type-body">${project.myContribution}</p>
+              </div>
+            </div>
+            <aside class="lg:col-span-5 space-y-4">
+              <span class="type-meta uppercase text-[#5B3CC4] block">Project Details</span>
+              <dl class="space-y-3">
+                ${project.projectInfo.map(item => `
+                  <div class="flex flex-col sm:flex-row sm:justify-between gap-1 py-1.5">
+                    <dt class="type-meta uppercase text-slate-500">${item.label}</dt>
+                    <dd class="type-desc text-slate-900 sm:text-right font-medium">
+                      ${item.link ? `<a href="${item.link}" target="_blank" rel="noreferrer" class="text-[#5B3CC4] hover:underline">${item.value}</a>` : item.value}
+                    </dd>
+                  </div>
+                `).join('')}
+              </dl>
+            </aside>
+          </section>
+
+          <section class="space-y-6 max-w-4xl">
+            <span class="type-meta uppercase text-[#5B3CC4] block">02 / Problem Context</span>
+            <h2 class="type-section text-slate-900">Understanding Multi-Stage Corporate Gifting</h2>
+            <p class="type-body">${project.problemContextIntro}</p>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+              ${project.problemStages.map((s, i) => `<li class="type-desc text-slate-800 flex items-start gap-2.5"><span class="type-meta text-[#5B3CC4] pt-0.5">0${i + 1}</span><span>${s}</span></li>`).join('')}
+            </ul>
+            <p class="type-body">${project.problemContextClosing}</p>
+            <blockquote class="pl-5 border-l-2 border-[#5B3CC4] py-1">
+              <span class="type-meta uppercase text-[#5B3CC4] block mb-1">Central UX Question</span>
+              <p class="type-section italic text-slate-900">${project.uxQuestion}</p>
+            </blockquote>
+          </section>
+
+          <section class="space-y-8">
+            <div class="max-w-3xl space-y-3">
+              <span class="type-meta uppercase text-[#5B3CC4] block">03 / Provisional Personas</span>
+              <h2 class="type-section text-slate-900">Key Platform User Types</h2>
+              <p class="type-body">${project.personasIntro}</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+              ${project.personas.map(per => `
+                <div class="space-y-5 pl-5 border-l-2 border-[#5B3CC4]">
+                  <div class="space-y-1">
+                    <span class="type-meta uppercase text-[#5B3CC4]">${per.badge}</span>
+                    <h3 class="type-subheading text-slate-900">${per.title}</h3>
+                    <p class="type-desc text-slate-800">${per.profile}</p>
+                  </div>
+                  <div class="space-y-2">
+                    <span class="type-meta uppercase text-slate-500 block">Goals</span>
+                    <ul class="space-y-1">${per.goals.map(g => `<li class="type-desc">&bull; ${g}</li>`).join('')}</ul>
+                  </div>
+                  <div class="space-y-2">
+                    <span class="type-meta uppercase text-slate-500 block">Potential Frustrations</span>
+                    <ul class="space-y-1">${per.frustrations.map(f => `<li class="type-desc">&bull; ${f}</li>`).join('')}</ul>
+                  </div>
+                  <div class="space-y-2">
+                    <span class="type-meta uppercase text-slate-500 block">Needs</span>
+                    <ul class="space-y-1">${per.needs.map(n => `<li class="type-desc">&bull; ${n}</li>`).join('')}</ul>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+            <p class="type-meta text-slate-500 max-w-3xl">${project.personasNote}</p>
+          </section>
+
+          <section class="space-y-8">
+            <div class="max-w-3xl space-y-3">
+              <span class="type-meta uppercase text-[#5B3CC4] block">04 / User Journey</span>
+              <h2 class="type-section text-slate-900">End-to-End Campaign Workflow</h2>
+              <p class="type-body">${project.journeySubtitle}</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+              ${project.journeyStages.map(st => `
+                <div class="space-y-3">
+                  <span class="type-meta text-[#5B3CC4] uppercase">Stage ${st.step}</span>
+                  <h3 class="type-subheading text-slate-900">${st.title}</h3>
+                  <p class="type-desc text-slate-800">${st.goal}</p>
+                  <ul class="space-y-1">${st.actions.map(a => `<li class="type-desc">&bull; ${a}</li>`).join('')}</ul>
+                  <p class="type-meta text-slate-600 pt-1">Audit focus: ${st.friction}</p>
+                </div>
+              `).join('')}
+            </div>
+            <p class="type-meta text-slate-500 max-w-3xl">${project.journeyNote}</p>
+          </section>
+
+          <section class="space-y-8">
+            <div class="max-w-3xl space-y-3">
+              <span class="type-meta uppercase text-[#5B3CC4] block">05 / Audit Methodology & Architecture</span>
+              <h2 class="type-section text-slate-900">Evaluating the Multi-Module Ecosystem</h2>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+              ${project.auditMethodologySteps.map(m => `
+                <div class="space-y-2">
+                  <span class="type-meta text-[#5B3CC4]">${m.step}</span>
+                  <h3 class="type-subheading text-slate-900">${m.title}</h3>
+                  <p class="type-desc">${m.desc}</p>
+                </div>
+              `).join('')}
+            </div>
+            <div class="space-y-4 pt-4">
+              <span class="type-meta uppercase text-[#5B3CC4] block">Platform Modules Reviewed</span>
+              <div class="flex flex-wrap gap-2.5">
+                ${project.architectureModules.map(mod => `<span class="type-meta px-4 py-2 rounded-full bg-white/85 border border-[#D4E4F2] text-slate-800">${mod}</span>`).join('')}
+              </div>
+            </div>
+          </section>
+
+          <section class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            <div class="space-y-4">
+              <span class="type-meta uppercase text-[#5B3CC4] block">06 / Collaboration & Direction</span>
+              <h2 class="type-section text-slate-900">Working Across Design & Engineering</h2>
+              <ul class="space-y-2.5">
+                ${project.collaborationPoints.map(pt => `<li class="type-body">&bull; ${pt}</li>`).join('')}
+              </ul>
+            </div>
+            <div class="space-y-4">
+              <span class="type-meta uppercase text-[#5B3CC4] block">07 / Outcome & Reflection</span>
+              <h2 class="type-section text-slate-900">Thinking Beyond Individual Screens</h2>
+              <p class="type-body">${project.outcomeParagraph}</p>
+              <p class="type-body italic text-slate-900">${project.reflectionParagraph}</p>
+              <div class="pt-2">
+                <a href="${project.liveAppUrl}" target="_blank" rel="noreferrer" class="type-btn min-h-[44px] px-6 py-3 rounded-full bg-slate-900 hover:bg-[#5B3CC4] text-white uppercase transition-colors inline-flex items-center gap-2">
+                  <span>Open Live Application</span>
+                  <i data-lucide="external-link" class="w-4 h-4" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </section>
+        `;
+      } else if (project.id === 'openego') {
+        html = `
+          <header class="space-y-8 max-w-4xl">
+            <div class="flex flex-wrap items-center gap-3">
+              ${project.metaBadges.map(b => `<span class="type-meta uppercase px-3.5 py-1.5 rounded-full bg-white/85 border border-[#D4E4F2] text-slate-700">${b}</span>`).join('')}
+            </div>
+            <div class="space-y-4">
+              <span class="type-meta uppercase text-[#5B3CC4] block">${project.discipline}</span>
+              <h1 class="type-page-title text-slate-900">${project.title}</h1>
+              <p class="type-section italic text-[#5B3CC4]">${project.subtitle}</p>
+            </div>
+          </header>
+
+          <div class="aspect-[16/9] w-full overflow-hidden bg-[#E2ECF5]">
+            <img src="${project.img}" alt="${project.title}" class="w-full h-full object-cover" />
+          </div>
+
+          <div class="space-y-16 max-w-4xl">
+            ${project.chapters.map(ch => `
+              <section class="space-y-4">
+                <h2 class="type-section text-slate-900">${ch.title}</h2>
+                ${ch.paragraphs.map(p => `<p class="type-body">${p}</p>`).join('')}
+                ${ch.bullets ? `<ul class="space-y-2 pt-2">${ch.bullets.map(b => `<li class="type-desc text-slate-800">&bull; ${b}</li>`).join('')}</ul>` : ''}
+              </section>
+            `).join('')}
+          </div>
+        `;
+      } else if (project.id === 'fitknees-app') {
+        html = `
+          <header class="space-y-8 max-w-4xl">
+            <div class="flex flex-wrap items-center gap-3">
+              ${project.metaBadges.map(b => `<span class="type-meta uppercase px-3.5 py-1.5 rounded-full bg-white/85 border border-[#D4E4F2] text-slate-700">${b}</span>`).join('')}
+            </div>
+            <div class="space-y-4">
+              <span class="type-meta uppercase text-[#5B3CC4] block">${project.discipline}</span>
+              <h1 class="type-page-title text-slate-900">${project.title}</h1>
+              <p class="type-section italic text-[#5B3CC4]">${project.subtitle}</p>
+            </div>
+          </header>
+
+          <div class="aspect-[16/9] w-full overflow-hidden bg-[#E2ECF5]">
+            <img src="${project.img}" alt="${project.title}" class="w-full h-full object-cover" />
+          </div>
+
+          <section class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+            <div class="lg:col-span-7 space-y-5">
+              <span class="type-meta uppercase text-[#5B3CC4] block">01 / Overview & Purpose</span>
+              <h2 class="type-section text-slate-900">Focused Mobile Activity Experience</h2>
+              ${project.overviewParagraphs.map(p => `<p class="type-body">${p}</p>`).join('')}
+            </div>
+            <aside class="lg:col-span-5 space-y-3">
+              <span class="type-meta uppercase text-[#5B3CC4] block">Project Metadata</span>
+              ${project.projectInfo.map(item => `
+                <div class="flex justify-between gap-4 py-1.5">
+                  <span class="type-meta uppercase text-slate-500">${item.label}</span>
+                  <span class="type-desc text-slate-900 font-medium text-right">${item.value}</span>
+                </div>
+              `).join('')}
+            </aside>
+          </section>
+
+          <section class="space-y-8">
+            <div class="space-y-2">
+              <span class="type-meta uppercase text-[#5B3CC4] block">02 / App Features & Functionality</span>
+              <h2 class="type-section text-slate-900">Core Capabilities</h2>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+              ${project.featuresList.map((f, i) => `
+                <div class="space-y-2 pl-5 border-l-2 border-[#5B3CC4]">
+                  <span class="type-meta text-[#5B3CC4]">0${i + 1}</span>
+                  <h3 class="type-subheading text-slate-900">${f.title}</h3>
+                  <p class="type-desc">${f.desc}</p>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+
+          <section class="space-y-8">
+            <div class="max-w-3xl space-y-3">
+              <span class="type-meta uppercase text-[#5B3CC4] block">03 / User Flows & Navigation</span>
+              <h2 class="type-section text-slate-900">Low-Friction Task Progression</h2>
+              <p class="type-body">${project.flowsDescription}</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+              ${project.flowSteps.map(st => `
+                <div class="space-y-2">
+                  <span class="type-meta text-[#5B3CC4]">Step ${st.step}</span>
+                  <h3 class="type-subheading text-slate-900">${st.title}</h3>
+                  <p class="type-desc">${st.desc}</p>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+
+          <section class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            <div class="space-y-4">
+              <span class="type-meta uppercase text-[#5B3CC4] block">04 / Exercise Tracking & Progress</span>
+              <h2 class="type-section text-slate-900">Scannable Activity Monitoring</h2>
+              ${project.trackingParagraphs.map(p => `<p class="type-body">${p}</p>`).join('')}
+            </div>
+            <div class="space-y-4">
+              <span class="type-meta uppercase text-[#5B3CC4] block">05 / Gamification Elements</span>
+              <h2 class="type-section text-slate-900">Visible Momentum & Feedback</h2>
+              ${project.gamificationParagraphs.map(p => `<p class="type-body">${p}</p>`).join('')}
+              <ul class="space-y-2 pt-2">
+                ${project.gamificationPoints.map(pt => `<li class="type-desc text-slate-800">&bull; ${pt}</li>`).join('')}
+              </ul>
+            </div>
+          </section>
+
+          <section class="space-y-8">
+            <div class="space-y-2">
+              <span class="type-meta uppercase text-[#5B3CC4] block">06 / Interface Design & Key Screens</span>
+              <h2 class="type-section text-slate-900">Application Screen Showcase</h2>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+              ${project.keyScreens.map((sc, i) => `
+                <figure class="space-y-3">
+                  <div class="aspect-[4/5] bg-white/80 border border-[#D4E4F2] flex flex-col items-center justify-center p-6 text-center">
+                    <span class="type-meta uppercase text-[#5B3CC4] mb-2">Screen 0${i + 1}</span>
+                    <p class="type-subheading text-slate-900">${sc.title}</p>
+                  </div>
+                  <figcaption class="type-desc">${sc.caption}</figcaption>
+                </figure>
+              `).join('')}
+            </div>
+          </section>
+
+          <section class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            <div class="space-y-4">
+              <span class="type-meta uppercase text-[#5B3CC4] block">07 / Visual Design System</span>
+              <h2 class="type-section text-slate-900">Typography, Colour & Components</h2>
+              <p class="type-body">${project.designSystemNote}</p>
+            </div>
+            <div class="space-y-4">
+              <span class="type-meta uppercase text-[#5B3CC4] block">08 / Final App Prototype</span>
+              <h2 class="type-section text-slate-900">Prototype Outcome</h2>
+              ${project.outcomeParagraphs.map(p => `<p class="type-body">${p}</p>`).join('')}
+            </div>
+          </section>
+        `;
+      } else if (project.id === 'fitknees-brand') {
+        html = `
+          <header class="space-y-8 max-w-4xl">
+            <div class="flex flex-wrap items-center gap-3">
+              ${project.metaBadges.map(b => `<span class="type-meta uppercase px-3.5 py-1.5 rounded-full bg-white/85 border border-[#D4E4F2] text-slate-700">${b}</span>`).join('')}
+            </div>
+            <div class="space-y-4">
+              <span class="type-meta uppercase text-[#5B3CC4] block">${project.discipline}</span>
+              <h1 class="type-page-title text-slate-900">${project.title}</h1>
+              <p class="type-section italic text-[#5B3CC4]">${project.subtitle}</p>
+            </div>
+          </header>
+
+          <div class="aspect-[16/9] w-full overflow-hidden bg-[#E2ECF5]">
+            <img src="${project.img}" alt="${project.title}" class="w-full h-full object-cover" />
+          </div>
+
+          <section class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+            <div class="lg:col-span-7 space-y-5">
+              <span class="type-meta uppercase text-[#5B3CC4] block">01 / Brand & Product Scope</span>
+              <h2 class="type-section text-slate-900">A Unified Physical & Visual Ecosystem</h2>
+              ${project.overviewParagraphs.map(p => `<p class="type-body">${p}</p>`).join('')}
+            </div>
+            <aside class="lg:col-span-5 space-y-3">
+              <span class="type-meta uppercase text-[#5B3CC4] block">Project Details</span>
+              ${project.projectInfo.map(item => `
+                <div class="flex justify-between gap-4 py-1.5">
+                  <span class="type-meta uppercase text-slate-500">${item.label}</span>
+                  <span class="type-desc text-slate-900 font-medium text-right">${item.value}</span>
+                </div>
+              `).join('')}
+            </aside>
+          </section>
+
+          <div class="space-y-20">
+            ${project.workstreams.map(ws => `
+              <section id="${ws.id}" class="space-y-8">
+                <div class="max-w-3xl space-y-3">
+                  <span class="type-meta uppercase text-[#5B3CC4] block">${ws.num} / ${ws.eyebrow}</span>
+                  <h2 class="type-section text-slate-900">${ws.title}</h2>
+                  <p class="type-body">${ws.intro}</p>
+                  <ul class="space-y-2 pt-2">
+                    ${ws.decisions.map(d => `<li class="type-desc text-slate-800">&bull; ${d}</li>`).join('')}
+                  </ul>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                  ${ws.slots.map(sl => `
+                    <figure class="space-y-2.5">
+                      <div class="aspect-[16/10] bg-white/80 border border-[#D4E4F2] flex flex-col items-center justify-center p-6 text-center">
+                        <span class="type-meta uppercase text-[#5B3CC4] mb-1">${sl.label}</span>
+                        <p class="type-subheading text-slate-900">${sl.title}</p>
+                        <p class="type-desc mt-1">${sl.detail}</p>
+                      </div>
+                    </figure>
+                  `).join('')}
+                </div>
+              </section>
+            `).join('')}
+          </div>
+
+          <section class="space-y-8">
+            <div class="max-w-3xl space-y-4">
+              <span class="type-meta uppercase text-[#5B3CC4] block">07 / Connected Ecosystem & Final Outputs</span>
+              <h2 class="type-section text-slate-900">Bringing Every Touchpoint Together</h2>
+              ${project.ecosystemParagraphs.map(p => `<p class="type-body">${p}</p>`).join('')}
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+              ${project.finalOutputs.map(out => `
+                <div class="space-y-1.5 pl-4 border-l-2 border-[#5B3CC4]">
+                  <h3 class="type-subheading text-slate-900">${out.area}</h3>
+                  <p class="type-desc">${out.items}</p>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+        `;
+      } else if (project.id === 'artabled') {
+        html = `
+          <header class="space-y-8 max-w-4xl">
+            <div class="flex flex-wrap items-center gap-3">
+              ${project.metaBadges.map(b => `<span class="type-meta uppercase px-3.5 py-1.5 rounded-full bg-white/85 border border-[#D4E4F2] text-slate-700">${b}</span>`).join('')}
+            </div>
+            <div class="space-y-4">
+              <span class="type-meta uppercase text-[#5B3CC4] block">${project.discipline}</span>
+              <h1 class="type-page-title text-slate-900">${project.title}</h1>
+              <p class="type-body max-w-3xl">${project.introText}</p>
+            </div>
+          </header>
+
+          <div class="aspect-[16/9] w-full overflow-hidden bg-white border border-[#D4E4F2] flex flex-col items-center justify-center p-8 text-center">
+            <span class="type-meta uppercase text-[#5B3CC4] mb-2">Hero Brand Composition</span>
+            <p class="type-page-title text-slate-900">ArtAbled</p>
+            <p class="type-desc mt-2">Primary Brand Identity Lockup & Visual Showcase</p>
+          </div>
+
+          <section class="max-w-3xl space-y-4">
+            <span class="type-meta uppercase text-[#5B3CC4] block">About ArtAbled</span>
+            <h2 class="type-section text-slate-900">An Inclusive Creative Community</h2>
+            <p class="type-body">${project.aboutText}</p>
+          </section>
+
+          <section class="space-y-8">
+            <span class="type-meta uppercase text-[#5B3CC4] block">Brand Direction</span>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+              <div class="space-y-2 pl-5 border-l-2 border-[#CF7180]">
+                <h3 class="type-subheading text-slate-900">Mission</h3>
+                <p class="type-desc text-slate-800">${project.brandDirection.mission}</p>
+              </div>
+              <div class="space-y-2 pl-5 border-l-2 border-[#7BC3E2]">
+                <h3 class="type-subheading text-slate-900">Vision</h3>
+                <p class="type-desc text-slate-800">${project.brandDirection.vision}</p>
+              </div>
+              <div class="space-y-2 pl-5 border-l-2 border-[#39B07D]">
+                <h3 class="type-subheading text-slate-900">Brand Personality</h3>
+                <p class="type-desc text-slate-800">${project.brandDirection.personality.join(' · ')}</p>
+              </div>
+              <div class="space-y-2 pl-5 border-l-2 border-[#EDE176]">
+                <h3 class="type-subheading text-slate-900">Brand Positioning</h3>
+                <p class="type-desc text-slate-800">${project.brandDirection.positioning}</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="space-y-8">
+            <div class="max-w-3xl space-y-3">
+              <span class="type-meta uppercase text-[#5B3CC4] block">Logo Identity</span>
+              <h2 class="type-section text-slate-900">Primary Mark & Letterform Construction</h2>
+              <p class="type-body">${project.logoExplanation}</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div class="aspect-[16/10] bg-white border border-[#D4E4F2] flex flex-col items-center justify-center p-8 text-center">
+                <span class="type-meta uppercase text-slate-500 mb-2">Primary Logo</span>
+                <p class="type-page-title text-slate-900">ArtAbled</p>
+              </div>
+              <div class="aspect-[16/10] bg-white border border-[#D4E4F2] flex flex-col items-center justify-center p-8 text-center">
+                <span class="type-meta uppercase text-slate-500 mb-2">Logo Mark & Construction</span>
+                <p class="type-page-title text-slate-900">Aa</p>
+                <p class="type-desc mt-1">Capital A (Art) + Calligraphic Lowercase a (Able)</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="space-y-8">
+            <div class="max-w-3xl space-y-3">
+              <span class="type-meta uppercase text-[#5B3CC4] block">Colour Palette</span>
+              <h2 class="type-section text-slate-900">Inspired by the Disability Pride Flag</h2>
+              <p class="type-body">${project.colourPaletteNote}</p>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+              ${project.colourPalette.map(c => `
+                <div class="aspect-[4/5] p-5 flex flex-col justify-end" style="background-color: ${c.hex}; border-radius: 0.375rem;">
+                  <span class="type-subheading ${c.textLight ? 'text-white' : 'text-slate-900'}">${c.name}</span>
+                  <span class="type-meta uppercase ${c.textLight ? 'text-white/85' : 'text-slate-800'}">${c.hex}</span>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+
+          <section class="space-y-8">
+            <div class="space-y-2">
+              <span class="type-meta uppercase text-[#5B3CC4] block">Typography System</span>
+              <h2 class="type-section text-slate-900">Miller Banner & Montserrat</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+              <div class="space-y-3">
+                <span class="type-meta uppercase text-slate-500">Primary Typeface</span>
+                <p class="type-page-title text-slate-900">Miller Banner</p>
+                <p class="type-desc">Display headings, expressive editorial titles, and campaign statements.</p>
+              </div>
+              <div class="space-y-3">
+                <span class="type-meta uppercase text-slate-500">Secondary Typeface</span>
+                <p class="type-page-title font-sans font-semibold text-slate-900">Montserrat</p>
+                <p class="type-desc">Body text, artist biographies, stationery details, and supporting communication.</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            <div class="space-y-4">
+              <span class="type-meta uppercase text-[#5B3CC4] block">Patterns & Icons</span>
+              <h2 class="type-section text-slate-900">Logo-Derived Visual Language</h2>
+              <div class="aspect-[16/10] bg-white/80 border border-[#D4E4F2] flex items-center justify-center p-6 text-center">
+                <p class="type-desc">Repeating Pattern Compositions & Independent Graphic Elements</p>
+              </div>
+            </div>
+            <div class="space-y-4">
+              <span class="type-meta uppercase text-[#5B3CC4] block">Photography Direction</span>
+              <h2 class="type-section text-slate-900">Product-First Visual Clarity</h2>
+              <ul class="space-y-2">
+                ${project.photographyPoints.map(pt => `<li class="type-body">&bull; ${pt}</li>`).join('')}
+              </ul>
+            </div>
+          </section>
+
+          <section class="space-y-8">
+            <div class="space-y-2">
+              <span class="type-meta uppercase text-[#5B3CC4] block">Brand Applications</span>
+              <h2 class="type-section text-slate-900">Print, Merchandise & Collateral</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+              ${project.brandApplications.map(app => `
+                <figure class="space-y-2.5">
+                  <div class="${app.aspect} bg-white/80 border border-[#D4E4F2] flex flex-col items-center justify-center p-6 text-center">
+                    <p class="type-subheading text-slate-900">${app.title}</p>
+                    <p class="type-desc mt-1">${app.detail}</p>
+                  </div>
+                </figure>
+              `).join('')}
+            </div>
+          </section>
+        `;
+      } else if (project.id === 'gandhigram') {
+        html = `
+          <header class="space-y-8 max-w-4xl">
+            <div class="flex flex-wrap items-center gap-3">
+              ${project.metaBadges.map(b => `<span class="type-meta uppercase px-3.5 py-1.5 rounded-full bg-white/85 border border-[#D4E4F2] text-slate-700">${b}</span>`).join('')}
+            </div>
+            <div class="space-y-4">
+              <span class="type-meta uppercase text-[#5B3CC4] block">${project.discipline}</span>
+              <h1 class="type-page-title text-slate-900">${project.title}</h1>
+              <p class="type-section italic text-[#5B3CC4]">${project.subtitle}</p>
+            </div>
+          </header>
+
+          <div class="aspect-[16/9] w-full overflow-hidden bg-[#E8E4DC]">
+            <img src="${project.img}" alt="${project.title}" class="w-full h-full object-cover" />
+          </div>
+
+          <section class="max-w-4xl space-y-5">
+            <span class="type-meta uppercase text-[#5B3CC4] block">01 / Project Overview</span>
+            <h2 class="type-section text-slate-900">Heritage in a Contemporary Context</h2>
+            ${project.overviewParagraphs.map(p => `<p class="type-body">${p}</p>`).join('')}
+            <p class="type-desc pt-2"><strong class="text-slate-900">Deliverables:</strong> ${project.deliverables}</p>
+          </section>
+
+          <section class="space-y-8">
+            <span class="type-meta uppercase text-[#5B3CC4] block">02 / Brand Background & Values</span>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+              ${project.backgroundValues.map(v => `
+                <div class="space-y-2 pl-5 border-l-2 border-[#5B3CC4]">
+                  <h3 class="type-subheading text-slate-900">${v.title}</h3>
+                  <p class="type-desc">${v.desc}</p>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+
+          <section class="space-y-6 max-w-4xl">
+            <span class="type-meta uppercase text-[#5B3CC4] block">03 / Visual Inspiration</span>
+            <h2 class="type-section text-slate-900">Sirumalai Hills and Three Rivers</h2>
+            <p class="type-body">${project.inspirationText}</p>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+              ${project.inspirationElements.map(el => `<li class="type-desc text-slate-800">&bull; ${el}</li>`).join('')}
+            </ul>
+          </section>
+
+          <section class="grid grid-cols-1 md:grid-cols-2 gap-10">
+            <div class="space-y-4">
+              <span class="type-meta uppercase text-[#5B3CC4] block">04 / Logo & Identity System</span>
+              <p class="type-body">${project.identityIntro}</p>
+              <div class="aspect-[16/10] bg-white/80 border border-[#D4E4F2] flex items-center justify-center p-6 text-center">
+                <p class="type-desc">Brand Book Asset Slot: Logo Variations & Guidelines</p>
+              </div>
+            </div>
+            <div class="space-y-4">
+              <span class="type-meta uppercase text-[#5B3CC4] block">05 / Colour Palette</span>
+              <p class="type-body">An earthy colour palette drawn from the natural landscape, herbs, and rural roots of Gandhigram.</p>
+              <div class="aspect-[16/10] bg-white/80 border border-[#D4E4F2] flex items-center justify-center p-6 text-center">
+                <p class="type-desc">Brand Book Asset Slot: Primary & Secondary Earthy Palette</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="space-y-8">
+            <div class="space-y-2">
+              <span class="type-meta uppercase text-[#5B3CC4] block">06 / Bilingual Typography</span>
+              <h2 class="type-section text-slate-900">Helvetica Neue and Lohit Tamil</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+              ${project.typographySystem.map(t => `
+                <div class="space-y-2 pl-5 border-l-2 border-slate-900">
+                  <span class="type-meta uppercase text-[#5B3CC4]">${t.role}</span>
+                  <h3 class="type-section text-slate-900">${t.family}</h3>
+                  <p class="type-desc">${t.desc}</p>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+
+          <section class="grid grid-cols-1 md:grid-cols-2 gap-10">
+            <div class="space-y-4">
+              <span class="type-meta uppercase text-[#5B3CC4] block">07 / Illustration System</span>
+              <h2 class="type-section text-slate-900">Women, Mountains and Rivers</h2>
+              <p class="type-body">${project.illustrationIntro}</p>
+              <div class="aspect-[16/10] bg-white/80 border border-[#D4E4F2] flex items-center justify-center p-6 text-center">
+                <p class="type-desc">Brand Book Asset Slot: Minimal Line Illustrations</p>
+              </div>
+            </div>
+            <div class="space-y-4">
+              <span class="type-meta uppercase text-[#5B3CC4] block">08 / Packaging & Product Labels</span>
+              <h2 class="type-section text-slate-900">Siddha & Ayurvedic Packaging Direction</h2>
+              <p class="type-body">${project.packagingIntro}</p>
+              <div class="aspect-[16/10] bg-white/80 border border-[#D4E4F2] flex items-center justify-center p-6 text-center">
+                <p class="type-desc">Brand Book Asset Slot: Product Label Concepts & Mockups</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="space-y-8">
+            <div class="space-y-2">
+              <span class="type-meta uppercase text-[#5B3CC4] block">09 / Brand Applications</span>
+              <h2 class="type-section text-slate-900">Stationery, Merchandise & Digital Communication</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+              ${project.applicationsList.map(app => `
+                <div class="space-y-3">
+                  <div class="aspect-[16/10] bg-white/80 border border-[#D4E4F2] flex items-center justify-center p-5 text-center">
+                    <p class="type-subheading text-slate-900">${app.title}</p>
+                  </div>
+                  <p class="type-desc">${app.detail}</p>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+
+          <section class="max-w-4xl space-y-4">
+            <span class="type-meta uppercase text-[#5B3CC4] block">10 / Design Approach & Final Showcase</span>
+            <h2 class="type-section text-slate-900">Restrained Forms, Recognisable Identity</h2>
+            <p class="type-body">${project.designApproach}</p>
+          </section>
+        `;
+      } else if (project.id === 'aaptam') {
+        html = `
+          <header class="space-y-8 max-w-4xl">
+            <div class="flex flex-wrap items-center gap-3">
+              ${project.metaBadges.map(b => `<span class="type-meta uppercase px-3.5 py-1.5 rounded-full bg-white/85 border border-[#D4E4F2] text-slate-700">${b}</span>`).join('')}
+            </div>
+            <div class="space-y-4">
+              <span class="type-meta uppercase text-[#5B3CC4] block">${project.discipline}</span>
+              <h1 class="type-page-title text-slate-900">${project.title}</h1>
+              <p class="type-section italic text-[#5B3CC4]">${project.subtitle}</p>
+            </div>
+          </header>
+
+          <div class="aspect-[16/9] w-full overflow-hidden bg-[#EFECE6]">
+            <img src="${project.img}" alt="${project.title}" class="w-full h-full object-cover" />
+          </div>
+
+          <section class="max-w-4xl space-y-5">
+            <span class="type-meta uppercase text-[#5B3CC4] block">01 / Project Introduction</span>
+            <h2 class="type-section text-slate-900">Traditional Indian Ingredients, Clear Communication</h2>
+            ${project.overviewParagraphs.map(p => `<p class="type-body">${p}</p>`).join('')}
+          </section>
+
+          <section class="space-y-10">
+            <div class="space-y-2">
+              <span class="type-meta uppercase text-[#5B3CC4] block">02 / The Product Range</span>
+              <h2 class="type-section text-slate-900">MillSip & MomVita Within One Brand Family</h2>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+              ${project.productRanges.map(pr => `
+                <div class="space-y-5 pl-5 border-l-2 border-[#5B3CC4]">
+                  <div class="space-y-1">
+                    <span class="type-meta uppercase text-[#5B3CC4]">Range ${pr.num} · Net Quantity: ${pr.netQuantity}</span>
+                    <h3 class="type-section text-slate-900">${pr.name}</h3>
+                    <p class="type-subheading text-slate-700">${pr.productType}</p>
+                  </div>
+                  <div class="aspect-[16/10] bg-white/80 border border-[#D4E4F2] flex items-center justify-center p-6 text-center">
+                    <p class="type-desc">Original Artwork Asset Slot: ${pr.name} Packaging & Label</p>
+                  </div>
+                  <div class="space-y-2">
+                    <span class="type-meta uppercase text-slate-500 block">Ingredients Shown in Artwork</span>
+                    <p class="type-desc text-slate-800">${pr.ingredients.join(' · ')}</p>
+                  </div>
+                  <div class="space-y-2">
+                    <span class="type-meta uppercase text-slate-500 block">Packaging Communication</span>
+                    <ul class="space-y-1">${pr.communication.map(c => `<li class="type-desc">&bull; ${c}</li>`).join('')}</ul>
+                  </div>
+                  <p class="type-desc italic text-slate-700">${pr.focusNote}</p>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+
+          <section class="space-y-8">
+            <div class="space-y-2">
+              <span class="type-meta uppercase text-[#5B3CC4] block">03 / Packaging Design</span>
+              <h2 class="type-section text-slate-900">Labels, Typography & Ingredient Details</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+              <div class="aspect-[4/3] bg-white/80 border border-[#D4E4F2] flex items-center justify-center p-6 text-center">
+                <p class="type-desc">Close-Up Crop: Packaging Typography</p>
+              </div>
+              <div class="aspect-[4/3] bg-white/80 border border-[#D4E4F2] flex items-center justify-center p-6 text-center">
+                <p class="type-desc">Close-Up Crop: Ingredient Compositions</p>
+              </div>
+              <div class="aspect-[4/3] bg-white/80 border border-[#D4E4F2] flex items-center justify-center p-6 text-center">
+                <p class="type-desc">Close-Up Crop: Original Benefit Icons</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="space-y-8">
+            <div class="space-y-2">
+              <span class="type-meta uppercase text-[#5B3CC4] block">04 / Product Communication</span>
+              <h2 class="type-section text-slate-900">MillSip Preparation Sequence</h2>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+              ${project.millsipPrepSteps.map(st => `
+                <div class="space-y-2">
+                  <span class="type-meta text-[#5B3CC4]">Step ${st.step}</span>
+                  <p class="type-body text-slate-900 font-medium">${st.text}</p>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+
+          <section class="grid grid-cols-1 md:grid-cols-2 gap-10">
+            <div class="space-y-4">
+              <span class="type-meta uppercase text-[#5B3CC4] block">05 / Visual Storytelling</span>
+              <h2 class="type-section text-slate-900">Brand-Story Storyboard</h2>
+              <p class="type-desc">Conceptual and promotional storyboard visuals exploring how Aaptam Foods presents its products through a wider narrative.</p>
+              <div class="aspect-[16/10] bg-white/80 border border-[#D4E4F2] flex items-center justify-center p-6 text-center">
+                <p class="type-desc">Conceptual Storyboard Visual Slot</p>
+              </div>
+            </div>
+            <div class="space-y-4">
+              <span class="type-meta uppercase text-[#5B3CC4] block">06 / Final Showcase</span>
+              <h2 class="type-section text-slate-900">Both Product Ranges Together</h2>
+              <p class="type-desc">MillSip and MomVita presented side by side as one cohesive Aaptam Foods product family.</p>
+              <div class="aspect-[16/10] bg-white/80 border border-[#D4E4F2] flex items-center justify-center p-6 text-center">
+                <p class="type-desc">Final Family Presentation Asset Slot</p>
+              </div>
+            </div>
+          </section>
+        `;
+      } else if (project.id === 'dunzo') {
+        html = `
+          <header class="space-y-8 max-w-4xl">
+            <div class="flex flex-wrap items-center gap-3">
+              ${project.metaBadges.map(b => `<span class="type-meta uppercase px-3.5 py-1.5 rounded-full bg-white/85 border border-[#D4E4F2] text-slate-700">${b}</span>`).join('')}
+            </div>
+            <div class="space-y-4">
+              <span class="type-meta uppercase text-[#5B3CC4] block">${project.discipline}</span>
+              <h1 class="type-page-title text-slate-900">${project.title}</h1>
+              <p class="type-body max-w-3xl">${project.introText}</p>
+            </div>
+            <blockquote class="pl-5 border-l-2 border-[#6B79FF] py-1">
+              <span class="type-meta uppercase text-[#5B3CC4] block mb-1">Central Design Challenge</span>
+              <p class="type-section italic text-slate-900">${project.centralChallenge}</p>
+            </blockquote>
+          </header>
+
+          <div class="aspect-[16/9] w-full overflow-hidden bg-[#1E293F]">
+            <img src="${project.img}" alt="${project.title}" class="w-full h-full object-cover" />
+          </div>
+
+          <section class="space-y-6 max-w-4xl">
+            <span class="type-meta uppercase text-[#5B3CC4] block">01 / Project Overview</span>
+            <h2 class="type-section text-slate-900">Moving Beyond One Pickup, One Store</h2>
+            <p class="type-body">Traditional delivery flows are generally structured around one pickup, one order, or one store. Real-life requirements often involve several destinations or products from different stores:</p>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              ${project.overviewBehaviours.map(b => `<li class="type-desc text-slate-800">&bull; ${b}</li>`).join('')}
+            </ul>
+          </section>
+
+          <section class="space-y-8">
+            <div class="space-y-2">
+              <span class="type-meta uppercase text-[#5B3CC4] block">02 / Research & Design Approach</span>
+              <h2 class="type-section text-slate-900">Stretched Double Diamond Process</h2>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+              ${project.doubleDiamond.map(dd => `
+                <div class="space-y-2 pl-4 border-l-2 border-[#6B79FF]">
+                  <span class="type-meta text-[#5B3CC4] uppercase">${dd.phase}</span>
+                  <h3 class="type-subheading text-slate-900">${dd.title}</h3>
+                  <p class="type-desc">${dd.desc}</p>
+                </div>
+              `).join('')}
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-2">
+              <div class="space-y-2">
+                <span class="type-meta uppercase text-slate-500 block">Competitive References Recorded</span>
+                <p class="type-body font-medium text-slate-900">${project.competitors.join(' · ')}</p>
+              </div>
+              <div class="space-y-2">
+                <span class="type-meta uppercase text-slate-500 block">Hybrid Persona Reference</span>
+                <p class="type-desc">Nikhil (hybrid persona). Placeholder reserved for original persona sheet details.</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="space-y-8">
+            <div class="space-y-2">
+              <span class="type-meta uppercase text-[#5B3CC4] block">03 / User Stories & Use Cases</span>
+              <h2 class="type-section text-slate-900">Grouped Requirements Across Users & Partners</h2>
+            </div>
+            <div class="space-y-10">
+              ${project.userStoryGroups.map(grp => `
+                <div class="space-y-4">
+                  <div>
+                    <h3 class="type-subheading text-slate-900">${grp.group}</h3>
+                    <span class="type-meta uppercase text-slate-500">${grp.subtitle}</span>
+                  </div>
+                  <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    ${grp.stories.map(st => `
+                      <div class="pl-4 border-l-2 border-[#5B3CC4] space-y-1.5">
+                        <span class="type-meta uppercase text-[#5B3CC4]">${st.context}</span>
+                        <p class="type-desc text-slate-800 italic">"${st.quote}"</p>
+                      </div>
+                    `).join('')}
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+
+          <section class="bg-[#1E293F] text-white p-8 sm:p-12 space-y-10" style="border-radius: 0.375rem;">
+            <div class="space-y-2">
+              <span class="type-meta uppercase text-[#00FFA4] block">04 / Solution Part 01 : Proposed Concept</span>
+              <h2 class="type-section text-white">ONE TO MANY</h2>
+              <p class="type-subheading text-[#4BAEF8]">One pickup. Multiple destinations.</p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+              <div class="space-y-3">
+                <span class="type-meta uppercase text-[#00FFA4] block">Scenarios</span>
+                <ul class="space-y-1.5">${project.oneToManyScenarios.map(s => `<li class="text-sm text-slate-200">&bull; ${s}</li>`).join('')}</ul>
+              </div>
+              <div class="space-y-3">
+                <span class="type-meta uppercase text-[#00FFA4] block">Proposed User Flow</span>
+                <ol class="space-y-1.5">${project.oneToManyFlow.map((s, i) => `<li class="text-sm text-slate-200">${i + 1}. ${s}</li>`).join('')}</ol>
+              </div>
+              <div class="space-y-3">
+                <span class="type-meta uppercase text-[#00FFA4] block">Interface Decisions</span>
+                <ul class="space-y-1.5">${project.oneToManyDecisions.map(d => `<li class="text-sm text-slate-200">&bull; ${d}</li>`).join('')}</ul>
+              </div>
+            </div>
+            <div class="pt-4 space-y-2 text-sm text-slate-300">
+              <span class="type-meta uppercase text-[#FFF06C] block">Operational Constraints & Assumptions (Subject to Validation)</span>
+              <p>Proposed constraints: Maximum four delivery points and a suggested maximum radius of 3 km between two delivery points (subject to validation using delivery data and testing). Backend assumption: an algorithm would identify the shortest route connecting the stops.</p>
+            </div>
+          </section>
+
+          <section class="space-y-8">
+            <div class="space-y-2">
+              <span class="type-meta uppercase text-[#5B3CC4] block">05 / Solution Part 02 : Proposed Concept</span>
+              <h2 class="type-section text-slate-900">MANY TO ONE</h2>
+              <p class="type-subheading text-[#5B3CC4]">Multiple stores. One ordering experience.</p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+              <div class="space-y-3">
+                <span class="type-meta uppercase text-slate-500 block">Scenarios</span>
+                <ul class="space-y-1.5">${project.manyToOneScenarios.map(s => `<li class="type-desc text-slate-800">&bull; ${s}</li>`).join('')}</ul>
+              </div>
+              <div class="space-y-3">
+                <span class="type-meta uppercase text-slate-500 block">Proposed User Flow</span>
+                <ol class="space-y-1.5">${project.manyToOneFlow.map((s, i) => `<li class="type-desc text-slate-800">${i + 1}. ${s}</li>`).join('')}</ol>
+              </div>
+              <div class="space-y-3">
+                <span class="type-meta uppercase text-slate-500 block">Interface Decisions</span>
+                <ul class="space-y-1.5">${project.manyToOneDecisions.map(d => `<li class="type-desc text-slate-800">&bull; ${d}</li>`).join('')}</ul>
+              </div>
+            </div>
+          </section>
+
+          <section class="space-y-6">
+            <span class="type-meta uppercase text-[#5B3CC4] block">06 / Additional Experience Considerations (Concepts Explored)</span>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+              ${project.additionalConsiderations.map(ac => `
+                <div class="space-y-2 pl-4 border-l-2 border-[#6B79FF]">
+                  <h3 class="type-subheading text-slate-900">${ac.title}</h3>
+                  <p class="type-desc">${ac.desc}</p>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+
+          <section class="space-y-8">
+            <div class="space-y-2">
+              <span class="type-meta uppercase text-[#5B3CC4] block">07 / Design System</span>
+              <h2 class="type-section text-slate-900">Colour, Typography, Gradients & Iconography</h2>
+            </div>
+            <div class="grid grid-cols-3 sm:grid-cols-5 lg:grid-cols-9 gap-3">
+              ${project.designSystemColours.map(c => `
+                <div class="aspect-square p-3 flex items-end" style="background-color: ${c.hex}; border-radius: 0.375rem;">
+                  <span class="type-meta ${c.textLight ? 'text-white' : 'text-slate-900'}">${c.hex}</span>
+                </div>
+              `).join('')}
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+              ${project.designSystemType.map(t => `
+                <div class="space-y-1">
+                  <h3 class="type-subheading text-slate-900">${t.family}</h3>
+                  <p class="type-desc">${t.weights}</p>
+                </div>
+              `).join('')}
+            </div>
+            <div class="flex flex-wrap gap-3">
+              ${project.designSystemIcons.map(ic => `
+                <span class="type-meta px-3.5 py-2 rounded-full bg-white/85 border border-[#D4E4F2] text-slate-800 inline-flex items-center gap-2">
+                  <i data-lucide="${ic.icon}" class="w-3.5 h-3.5 text-[#5B3CC4]" aria-hidden="true"></i>
+                  <span>${ic.name}</span>
+                </span>
+              `).join('')}
+            </div>
+          </section>
+
+          <section class="space-y-8">
+            <div class="space-y-2">
+              <span class="type-meta uppercase text-[#5B3CC4] block">08 / Final Design Showcase</span>
+              <h2 class="type-section text-slate-900">Existing Reference & Proposed Concept Screens</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+              ${project.showcaseScreens.map(sc => `
+                <figure class="space-y-2.5">
+                  <div class="aspect-[16/10] bg-white/85 border border-[#D4E4F2] flex flex-col items-center justify-center p-6 text-center">
+                    <span class="type-meta uppercase text-[#5B3CC4] mb-1">${sc.badge}</span>
+                    <p class="type-subheading text-slate-900">${sc.title}</p>
+                  </div>
+                  <figcaption class="type-desc">${sc.caption}</figcaption>
+                </figure>
+              `).join('')}
+            </div>
+          </section>
+
+          <section class="max-w-4xl space-y-4">
+            <span class="type-meta uppercase text-[#5B3CC4] block">09 / Reflection & Takeaways</span>
+            <h2 class="type-section text-slate-900">Key Explorations</h2>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              ${project.reflectionTakeaways.map(rt => `<li class="type-desc text-slate-800">&bull; ${rt}</li>`).join('')}
+            </ul>
+          </section>
+        `;
+      }
+
+      container.innerHTML = html;
+      renderSuggestedProjects(project.id);
+      navigateTo('project');
+    }
+
+    // =====================================================================
+    // DYNAMIC ROTATING HERO ROLE ANIMATION (EXACT 6 TITLES, 2.8s INTERVAL)
+    // =====================================================================
+    function initRoleRotation() {
+      const roles = [
+        'Brand Designer',
+        'Product Designer',
+        'Visual Designer',
+        'Packaging Designer',
+        'UX/UI Designer',
+        'Creative Designer'
+      ];
+
+      let currentIndex = 0;
+      const wrapper = document.getElementById('role-wrapper');
+      const textEl = document.getElementById('role-text');
+      if (!wrapper || !textEl) return;
+
+      const syncWrapperWidth = () => {
+        wrapper.style.width = textEl.offsetWidth + 'px';
+      };
+
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(syncWrapperWidth);
+      } else {
+        setTimeout(syncWrapperWidth, 120);
+      }
+      window.addEventListener('resize', syncWrapperWidth);
+
+      setInterval(() => {
+        textEl.style.opacity = '0';
+        textEl.style.transform = 'translateY(-10px)';
+
+        setTimeout(() => {
+          currentIndex = (currentIndex + 1) % roles.length;
+          textEl.textContent = roles[currentIndex];
+
+          textEl.style.transition = 'none';
+          textEl.style.transform = 'translateY(10px)';
+
+          void textEl.offsetWidth;
+          syncWrapperWidth();
+
+          requestAnimationFrame(() => {
+            textEl.style.transition = '';
+            textEl.style.opacity = '1';
+            textEl.style.transform = 'translateY(0)';
+          });
+        }, 420);
+      }, 2800);
+    }
+
+    // Initialize everything on DOM ready
+    window.addEventListener('DOMContentLoaded', () => {
+      try {
+        renderProjectGrids();
+        initRoleRotation();
+        if (window.lucide) lucide.createIcons();
+      } catch (err) {
+        console.error('Portfolio initialization error:', err);
+      }
+    });
+  </script>
+</body>
+</html>
