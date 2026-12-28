@@ -639,6 +639,24 @@
     html.dark .rj-opp-cell {
       background-color: rgba(167, 139, 250, 0.08) !important;
     }
+
+    /* ===================================================================== */
+    /* SITE-WIDE ORPHAN / WIDOW PREVENTION                                   */
+    /* ===================================================================== */
+    h1, h2, h3, h4,
+    .type-hero,
+    .type-page-title,
+    .type-case-title,
+    .type-section,
+    .type-subheading {
+      text-wrap: balance;
+    }
+
+    p, li, blockquote, figcaption,
+    .type-body,
+    .rj-cell {
+      text-wrap: pretty;
+    }
   </style>
 </head>
 <body class="antialiased selection:bg-blue-100 selection:text-slate-900 overflow-x-hidden">
@@ -1052,7 +1070,7 @@
             </svg>
           </span>
 
-          <span class="font-bold text-slate-900">and a love for all things creative,</span>
+          <span class="font-bold text-slate-900">and a&nbsp;love for all things&nbsp;creative,</span>
 
           <!-- 2. Hero Pill 01: Rainbow Gradient -->
           <span
@@ -1082,10 +1100,10 @@
             <img id="hero-pill-img-2" src="assets/projects/home/hero-pill-2.jpg" alt="Cosmic galaxy nebula" decoding="async" onerror="handlePortfolioImgError(this)" class="w-full h-full object-cover" />
           </span>
 
-          <span class="text-slate-800">I work as a</span>
+          <span class="text-slate-800 whitespace-nowrap">I&nbsp;work&nbsp;as&nbsp;a</span>
 
           <!-- Dynamic Rotating Role (ONLY this rotates) -->
-          <span id="role-wrapper" class="mx-1">
+          <span id="role-wrapper" class="ml-1">
             <span id="role-text" class="italic text-[#5B3CC4]">Visual Designer</span>
           </span><span class="text-slate-800">,</span>
 
@@ -1096,7 +1114,7 @@
             </svg>
           </span>
 
-          <span class="italic text-slate-800">turning ideas into thoughtful visuals,</span>
+          <span class="italic text-slate-800">turning ideas into thoughtful&nbsp;visuals,</span>
 
           <!-- 5. Hero Pill 03: Sky -->
           <span
@@ -1112,7 +1130,7 @@
             <img id="hero-pill-img-3" src="assets/projects/home/hero-pill-3.jpg" alt="Blue sky with soft clouds" decoding="async" onerror="handlePortfolioImgError(this)" class="w-full h-full object-cover" />
           </span>
 
-          <span class="font-bold text-slate-900">experiences and identities.</span>
+          <span class="font-bold text-slate-900">experiences and&nbsp;identities.</span>
         </h1>
 
         <!-- Primary & Secondary Actions (Hick's Law & Fitts's Law) -->
@@ -6867,6 +6885,51 @@
       setTheme(isDark ? 'light' : 'dark');
     }
 
+    // Site-wide orphan-word prevention: joins the last two words of multi-word text blocks
+    // with a non-breaking space so single words never sit alone on the final line.
+    function preventOrphans(root = document) {
+      const selector = 'p, h1, h2, h3, h4, li, blockquote, figcaption, .type-body, .type-section, .type-subheading, .type-case-title, .type-page-title';
+      const nodes = root.querySelectorAll ? root.querySelectorAll(selector) : [];
+      for (const el of nodes) {
+        if (el.dataset.orphanFixed === '1') continue;
+        if (el.classList.contains('type-hero')) continue;
+        if (el.closest('nav, #role-wrapper, svg, script, style, .no-orphan-fix')) continue;
+        // Find the last non-empty text node inside this element (excluding buttons/inputs/code)
+        const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, {
+          acceptNode(node) {
+            if (!node.nodeValue || !node.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+            const p = node.parentElement;
+            if (!p || p.closest('script, style, svg, code, pre, kbd, #role-wrapper')) return NodeFilter.FILTER_REJECT;
+            return NodeFilter.FILTER_ACCEPT;
+          }
+        });
+        let lastNode = null;
+        let cur;
+        while ((cur = walker.nextNode())) lastNode = cur;
+        if (!lastNode) continue;
+
+        const text = lastNode.nodeValue;
+        const trimmed = text.trimEnd();
+        const trailing = text.slice(trimmed.length);
+        // Only act when there are at least 3 words in the full block
+        const totalWords = (el.textContent || '').trim().split(/\s+/).filter(Boolean).length;
+        if (totalWords < 3) continue;
+        // Replace the final regular ASCII space between the last two words with NBSP
+        // Skip if the final word is very long (>18 chars) to avoid horizontal overflow on narrow mobile screens
+        const m = trimmed.match(/(\S+)([ ]+)(\S+)$/);
+        if (m && m[3].length <= 18) {
+          lastNode.nodeValue = trimmed.slice(0, m.index) + m[1] + '\u00A0' + m[3] + trailing;
+          el.dataset.orphanFixed = '1';
+        }
+      }
+    }
+
+    let orphanTimer = null;
+    function schedulePreventOrphans() {
+      if (orphanTimer) clearTimeout(orphanTimer);
+      orphanTimer = setTimeout(() => preventOrphans(document), 60);
+    }
+
     // Initialize everything on DOM ready
     window.addEventListener('DOMContentLoaded', async () => {
       try {
@@ -6906,6 +6969,12 @@
         renderProjectGrids();
         renderAboutPortrait();
         initRoleRotation();
+        preventOrphans(document);
+        // Keep dynamically rendered project views and modals orphan-free
+        const mainEl = document.querySelector('main') || document.body;
+        if (window.MutationObserver && mainEl) {
+          new MutationObserver(schedulePreventOrphans).observe(mainEl, { childList: true, subtree: true });
+        }
         if (window.lucide) lucide.createIcons();
       } catch (err) {
         console.error('Portfolio initialization error:', err);
