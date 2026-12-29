@@ -1566,98 +1566,11 @@
           }
         ],
         personasNote: 'These personas represent plausible platform users inferred from the modules. Validate their job responsibilities, needs and frustrations before presenting them as research findings.',
-        journeySubtitle: 'Primary journey: Managing a corporate gifting campaign. Hypothesised workflow based on the product modules; verify the actual sequence against the application.',
-        journeyStages: [
-          {
-            step: '01',
-            title: 'Understand the requirement',
-            goal: 'Understand the gifting requirement and organise the work.',
-            actions: [
-              'Identify campaign requirements.',
-              'Review project information.',
-              'Organise relevant references.'
-            ],
-            friction: 'Information scattered across sections'
-          },
-          {
-            step: '02',
-            title: 'Plan the campaign',
-            goal: 'Set up and organise the gifting activity.',
-            actions: [
-              'Create or access a campaign.',
-              'Organise the associated project.',
-              'Review campaign information.'
-            ],
-            friction: 'Unclear hierarchy or navigation'
-          },
-          {
-            step: '03',
-            title: 'Explore and select gifts',
-            goal: 'Identify suitable products and gift options.',
-            actions: [
-              'Explore product catalogues.',
-              'Review gift options.',
-              'Access relevant product information.'
-            ],
-            friction: 'Product information discoverability'
-          },
-          {
-            step: '04',
-            title: 'Coordinate orders',
-            goal: 'Manage order information and related records.',
-            actions: [
-              'Access CRM information.',
-              'Organise orders.',
-              'Review order details and status.'
-            ],
-            friction: 'Order visibility and information organisation'
-          },
-          {
-            step: '05',
-            title: 'Prepare the gifts',
-            goal: 'Coordinate the fulfilment process.',
-            actions: [
-              'Coordinate assembly.',
-              'Review packaging information.',
-              'Manage operational details.'
-            ],
-            friction: 'Handoffs between operational modules'
-          },
-          {
-            step: '06',
-            title: 'Ship and track',
-            goal: 'Manage shipment information and delivery progress.',
-            actions: [
-              'Access shipping details.',
-              'Review available shipment information.',
-              'Track delivery status where supported.'
-            ],
-            friction: 'Visibility of fulfilment progress'
-          }
-        ],
-        journeyComparisonTable: [
-          { stage: 'Requirement', goal: 'Understand the brief', area: 'Projects / References', consideration: 'Information clarity' },
-          { stage: 'Planning', goal: 'Organise campaign', area: 'Campaigns', consideration: 'Navigation' },
-          { stage: 'Selection', goal: 'Choose gifts', area: 'Gifts / Products', consideration: 'Discoverability' },
-          { stage: 'Coordination', goal: 'Manage orders', area: 'CRM / Orders', consideration: 'Information hierarchy' },
-          { stage: 'Preparation', goal: 'Prepare gifts', area: 'Assembly / Packaging', consideration: 'Workflow clarity' },
-          { stage: 'Delivery', goal: 'Track shipment', area: 'Shipping', consideration: 'Status visibility' }
-        ],
-        journeyNote: 'These potential friction points are audit questions, not confirmed problems. Replace them with actual findings once verified examples from the review are added.',
         auditMethodologySteps: [
           { step: '01', title: 'Product understanding', desc: 'Reviewed the product requirements and understood the functional purpose of the different modules.' },
           { step: '02', title: 'Experience evaluation', desc: 'Reviewed the application, navigation, interface hierarchy, and workflows to identify issues.' },
           { step: '03', title: 'Identifying improvements', desc: 'Documented observations, identified opportunities, and suggested improvements.' },
           { step: '04', title: 'Team alignment', desc: 'Guided the audit discussions, communicated findings, reviewed design work, and provided direction to designers and developers.' }
-        ],
-        auditFrameworkTable: [
-          { area: 'Information architecture', examine: 'Module relationships and hierarchy' },
-          { area: 'Navigation', examine: 'Ease of accessing different areas' },
-          { area: 'Usability', examine: 'Clarity of interface interactions' },
-          { area: 'Information hierarchy', examine: 'Priority and organisation of information' },
-          { area: 'Workflow continuity', examine: 'Transitions between tasks' },
-          { area: 'Consistency', examine: 'Repeated patterns and components' },
-          { area: 'Feedback', examine: 'System responses and status communication' }
         ],
         architectureModules: [
           'Dashboard',
@@ -1681,15 +1594,6 @@
           'Contributed to design decisions across the application.'
         ],
         liveAppUrl: 'https://revereapplication.vercel.app',
-        liveScreenSequence: [
-          'Dashboard',
-          'Campaigns and Projects',
-          'Gifts and Products',
-          'CRM and References',
-          'Orders',
-          'Assembly and Packaging',
-          'Shipping'
-        ],
         outcomeParagraph: 'My contribution supported the evaluation and design direction of a multi-module corporate gifting platform. Through UX reviews, recommendations, design guidance, and collaboration, I contributed to decisions across the application.',
         reflectionParagraph: 'Revére helped me look at product design beyond individual screens. It required understanding how different modules connect, evaluating the user experience across workflows, communicating recommendations, and guiding a team towards a more cohesive product experience.'
       },
@@ -2539,14 +2443,7 @@
       ],
       revere: [
         { key: 'cover', label: 'Hero & Card Cover' },
-        { key: 'audit-overview', label: '01 / Existing Platform Overview & Audit Visual' },
-        { key: 'screen-0', label: '05 / Screen 01: Dashboard' },
-        { key: 'screen-1', label: '05 / Screen 02: Campaigns and Projects' },
-        { key: 'screen-2', label: '05 / Screen 03: Gifts and Products' },
-        { key: 'screen-3', label: '05 / Screen 04: CRM and References' },
-        { key: 'screen-4', label: '05 / Screen 05: Orders' },
-        { key: 'screen-5', label: '05 / Screen 06: Assembly and Packaging' },
-        { key: 'screen-6', label: '05 / Screen 07: Shipping' }
+        { key: 'audit-overview', label: '01 / Existing Platform Overview & Audit Visual' }
       ],
       openego: [
         { key: 'cover', label: 'Hero & Card Cover' },
@@ -4280,21 +4177,14 @@
                 </div>
               </div>
               <div class="rj-curve-band relative border-b border-[#E2EDF7] bg-[#FAFCFF]" style="grid-column: 2 / -1; height: 184px;">
-                <!-- Subtle horizontal scale bands & smooth SVG experience spline -->
                 <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 1600 160" preserveAspectRatio="none" aria-hidden="true">
-                  <!-- Reference level lines -->
                   <line x1="0" y1="32" x2="1600" y2="32" stroke="#D1FAE5" stroke-width="1" stroke-dasharray="4 6" />
                   <line x1="0" y1="80" x2="1600" y2="80" stroke="#E2EDF7" stroke-width="1" stroke-dasharray="4 6" />
                   <line x1="0" y1="128" x2="1600" y2="128" stroke="#FDE68A" stroke-width="1" stroke-dasharray="4 6" />
-
-                  <!-- Vertical column separators aligned to 8 equal columns -->
                   ${[200, 400, 600, 800, 1000, 1200, 1400].map(x => `<line x1="${x}" y1="0" x2="${x}" y2="160" stroke="#E2EDF7" stroke-width="1" />`).join('')}
-
-                  <!-- Hypothesised emotional curve -->
                   <path d="${pathD}" fill="none" stroke="#5B3CC4" stroke-width="2.5" vector-effect="non-scaling-stroke" />
                 </svg>
 
-                <!-- Crisp HTML 8-column node & label overlay (non-warped circles and typography) -->
                 <div class="relative z-10 grid h-full" style="grid-template-columns: repeat(8, 1fr);">
                   ${stages.map(s => {
                     const topPct = (s.emotionY / 160) * 100;
@@ -4501,29 +4391,6 @@
               <div class="flex flex-wrap gap-2.5">
                 ${project.architectureModules.map(mod => `<span class="type-meta px-4 py-2 rounded-full bg-white/85 border border-[#D4E4F2] text-slate-800">${mod}</span>`).join('')}
               </div>
-            </div>
-          </section>
-
-          <section class="space-y-8">
-            <div class="space-y-2">
-              <span class="type-meta uppercase text-[#5B3CC4] block">Platform Screens &amp; Interface Visuals</span>
-              <h2 class="type-section text-slate-900">Key Application Modules</h2>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-              ${project.liveScreenSequence.map((screenName, i) => `
-                <figure class="space-y-2.5">
-                  ${renderUploadSlot('revere', `screen-${i}`, {
-                    aspectClass: 'aspect-[16/10]',
-                    caption: screenName,
-                    alt: `Revére: ${screenName}`,
-                    placeholderHtml: `
-                      <span class="type-meta uppercase text-[#5B3CC4] mb-1">Screen 0${i + 1}</span>
-                      <p class="type-subheading text-slate-900">${screenName}</p>
-                    `
-                  })}
-                  <figcaption class="type-desc">${screenName}</figcaption>
-                </figure>
-              `).join('')}
             </div>
           </section>
 
