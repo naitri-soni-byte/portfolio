@@ -640,6 +640,12 @@
       background-color: rgba(167, 139, 250, 0.08) !important;
     }
 
+    html.dark [class*="bg-white/80"] {
+      background-color: rgba(30, 41, 59, 0.72) !important;
+      border-color: #334155 !important;
+      color: #CBD5E1 !important;
+    }
+
     /* ===================================================================== */
     /* SITE-WIDE ORPHAN / WIDOW PREVENTION                                   */
     /* ===================================================================== */
@@ -879,155 +885,226 @@
       </section>
 
       <!-- 06. Work Experience (Distinct Editorial Career Timeline Inside About) -->
-      <section aria-label="Work Experience" class="space-y-12 pt-4">
-        <div class="max-w-3xl space-y-3">
-          <span class="type-meta uppercase text-[#5B3CC4] block">06 / Career Timeline</span>
+      <section aria-label="Work Experience" class="space-y-16 pt-8">
+        <div class="max-w-2xl space-y-4">
+          <span class="type-meta uppercase text-[#5B3CC4] block tracking-widest">06 / Career Timeline</span>
           <h2 class="type-section text-slate-900">Work Experience</h2>
-          <p class="type-body">
+          <p class="type-body leading-[1.85]">
             A chronological overview of my professional experience across product design, brand identity, packaging, art direction, and multidisciplinary visual communication.
           </p>
         </div>
 
-        <div class="relative pl-6 sm:pl-10 space-y-14 border-l border-[#93C5FD]/60">
+        <div class="relative pl-7 sm:pl-12 space-y-20 border-l border-[#93C5FD]/60">
 
           <!-- 01. FiniteLoop (Includes OpenEgo as a brand experience within FiniteLoop) -->
-          <article class="relative space-y-5">
-            <span class="absolute -left-[29px] sm:-left-[45px] top-1.5 w-2.5 h-2.5 rounded-full bg-[#5B3CC4] ring-4 ring-[#F0F7FD]" aria-hidden="true"></span>
+          <article class="relative space-y-7">
+            <span class="absolute -left-[33px] sm:-left-[53px] top-2 w-2.5 h-2.5 rounded-full bg-[#5B3CC4] ring-4 ring-[#F0F7FD]" aria-hidden="true"></span>
 
-            <div class="space-y-1">
-              <span class="type-meta uppercase text-[#5B3CC4] block">01</span>
+            <header class="space-y-2">
+              <span class="type-meta uppercase text-[#5B3CC4] block tracking-widest">01</span>
               <h3 class="type-section text-slate-900">FiniteLoop</h3>
-              <p class="type-subheading text-slate-800">UI/UX Designer</p>
-            </div>
+              <p class="type-subheading text-slate-700 pt-0.5">UI/UX Designer</p>
+            </header>
 
-            <div class="max-w-3xl space-y-4">
-              <p class="type-body">
-                Worked on digital product experiences across healthcare and SaaS, designing web and mobile applications. My work involved translating business requirements into user flows, wireframes, prototypes and high-fidelity interfaces. I also contributed to design systems, reusable components and responsive layouts while collaborating with developers and stakeholders to improve product usability and accessibility.
+            <div class="max-w-[65ch] space-y-5">
+              <p class="type-body leading-[1.85]">
+                Worked on digital product experiences across healthcare and SaaS, designing web and mobile applications. Translated business requirements into user flows, wireframes, prototypes, and high-fidelity interfaces.
+              </p>
+              <p class="type-body leading-[1.85]">
+                Contributed to design systems, reusable components, and responsive layouts while collaborating closely with developers and stakeholders to improve product usability and accessibility.
               </p>
 
-              <p class="type-meta uppercase text-slate-500">
-                Key Work: Product design &middot; UX improvements &middot; User flows &middot; Wireframing &middot; Prototyping &middot; High-fidelity UI &middot; Design systems &middot; Responsive interfaces &middot; Marketing presentations
-              </p>
+              <div class="space-y-3 pt-2">
+                <span class="type-meta uppercase text-slate-500 block tracking-widest">Key Work</span>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Product Design</span>
+                  <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">UX Improvements</span>
+                  <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">User Flows</span>
+                  <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Wireframing</span>
+                  <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Prototyping</span>
+                  <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">High-Fidelity UI</span>
+                  <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Design Systems</span>
+                  <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Responsive Interfaces</span>
+                  <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Marketing Presentations</span>
+                </div>
+              </div>
 
               <!-- Brand Experience Within FiniteLoop: OpenEgo -->
-              <div class="pl-5 border-l-2 border-[#5B3CC4] space-y-3 pt-2 mt-4">
-                <div class="space-y-0.5">
-                  <span class="type-meta uppercase text-[#5B3CC4] block">Brand Experience Within FiniteLoop</span>
+              <div class="pl-6 py-4 mt-8 border-l-2 border-[#5B3CC4] space-y-5">
+                <header class="space-y-1.5">
+                  <span class="type-meta uppercase text-[#5B3CC4] block tracking-widest">Brand Experience Within FiniteLoop</span>
                   <h4 class="type-subheading text-slate-900">OpenEgo : Brand &amp; Product Designer</h4>
+                </header>
+                <p class="type-body leading-[1.85]">
+                  Worked across visual identity, product packaging, digital presence, and marketing communication. Developed packaging concepts for perfumes, incense sticks, roll-ons, saree scents, and gifting collections, along with labels, bottle graphics, and physical brand touchpoints.
+                </p>
+                <p class="type-body leading-[1.85]">
+                  Also led e-commerce experience design, product storytelling, social media campaigns, product launches, creative direction, and cohesive brand communication.
+                </p>
+                <div class="space-y-3 pt-1">
+                  <span class="type-meta uppercase text-slate-500 block tracking-widest">Key Work</span>
+                  <div class="flex flex-wrap gap-2">
+                    <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Brand Identity</span>
+                    <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Packaging Design</span>
+                    <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Product Design</span>
+                    <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">E-Commerce UI</span>
+                    <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Product Photography</span>
+                    <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Art Direction</span>
+                    <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Campaign Creatives</span>
+                    <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">SEO Content</span>
+                    <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Retail Displays</span>
+                    <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Gifting Collections</span>
+                  </div>
                 </div>
-                <p class="type-desc text-slate-800">
-                  Worked across the brand's visual identity, product packaging, digital presence and marketing communication. My role involved developing packaging concepts for perfumes, incense sticks, roll-ons, saree scents and gifting collections, along with designing labels, bottle graphics and other physical brand touchpoints. I also worked on the e-commerce experience, product storytelling, social media campaigns, product launches, creative direction and brand communication.
-                </p>
-                <p class="type-meta uppercase text-slate-500">
-                  Key Work: Brand identity &middot; Packaging design &middot; Product design &middot; E-commerce UI &middot; Product photography &middot; Art direction &middot; Campaign creatives &middot; SEO content &middot; Retail displays &middot; Gifting collections
-                </p>
               </div>
             </div>
           </article>
 
           <!-- 02. Freelance / Self-employed -->
-          <article class="relative space-y-4">
-            <span class="absolute -left-[29px] sm:-left-[45px] top-1.5 w-2.5 h-2.5 rounded-full bg-slate-900 ring-4 ring-[#F0F7FD]" aria-hidden="true"></span>
+          <article class="relative space-y-6">
+            <span class="absolute -left-[33px] sm:-left-[53px] top-2 w-2.5 h-2.5 rounded-full bg-slate-900 ring-4 ring-[#F0F7FD]" aria-hidden="true"></span>
 
-            <div class="space-y-1">
-              <span class="type-meta uppercase text-[#5B3CC4] block">02</span>
+            <header class="space-y-2">
+              <span class="type-meta uppercase text-[#5B3CC4] block tracking-widest">02</span>
               <h3 class="type-section text-slate-900">Freelance</h3>
-              <p class="type-subheading text-slate-800">Designer &amp; Creative Consultant</p>
-            </div>
+              <p class="type-subheading text-slate-700 pt-0.5">Designer &amp; Creative Consultant</p>
+            </header>
 
-            <div class="max-w-3xl space-y-3">
-              <p class="type-body">
-                Worked independently with startups on design and communication requirements, taking projects from initial concepts through to final execution. My work covered digital experiences, brand identity, packaging, presentations and marketing materials, managing different creative requirements across multiple projects.
+            <div class="max-w-[65ch] space-y-5">
+              <p class="type-body leading-[1.85]">
+                Worked independently with startups on design and communication requirements, guiding projects end to end from initial concepts through final execution.
               </p>
-              <p class="type-meta uppercase text-slate-500">
-                Key Work: UI/UX &middot; Branding &middot; Packaging &middot; Visual communication &middot; Social media design &middot; Presentations &middot; Creative consulting
+              <p class="type-body leading-[1.85]">
+                Covered digital experiences, brand identity, packaging, presentations, and marketing materials while managing diverse creative deliverables across multiple concurrent projects.
               </p>
+              <div class="space-y-3 pt-2">
+                <span class="type-meta uppercase text-slate-500 block tracking-widest">Key Work</span>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">UI/UX</span>
+                  <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Branding</span>
+                  <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Packaging</span>
+                  <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Visual Communication</span>
+                  <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Social Media Design</span>
+                  <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Presentations</span>
+                  <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Creative Consulting</span>
+                </div>
+              </div>
             </div>
           </article>
 
           <!-- 03. Vivi5 Studios -->
-          <article class="relative space-y-4">
-            <span class="absolute -left-[29px] sm:-left-[45px] top-1.5 w-2.5 h-2.5 rounded-full bg-slate-700 ring-4 ring-[#F0F7FD]" aria-hidden="true"></span>
+          <article class="relative space-y-6">
+            <span class="absolute -left-[33px] sm:-left-[53px] top-2 w-2.5 h-2.5 rounded-full bg-slate-700 ring-4 ring-[#F0F7FD]" aria-hidden="true"></span>
 
-            <div class="space-y-1">
-              <span class="type-meta uppercase text-[#5B3CC4] block">03</span>
+            <header class="space-y-2">
+              <span class="type-meta uppercase text-[#5B3CC4] block tracking-widest">03</span>
               <h3 class="type-section text-slate-900">Vivi5 Studios</h3>
-              <p class="type-subheading text-slate-800">Designer Consultant</p>
-            </div>
+              <p class="type-subheading text-slate-700 pt-0.5">Designer Consultant</p>
+            </header>
 
-            <div class="max-w-3xl space-y-3">
-              <p class="type-body">
-                Worked on branding and visual communication assignments, creating visual assets and digital illustrations for different creative requirements. Collaborated with multidisciplinary teams to develop concepts and deliver campaign and digital experience materials.
+            <div class="max-w-[65ch] space-y-5">
+              <p class="type-body leading-[1.85]">
+                Worked on branding and visual communication assignments, creating custom visual assets and digital illustrations tailored to diverse creative briefs.
               </p>
-              <p class="type-meta uppercase text-slate-500">
-                Key Work: Branding assets &middot; Digital illustrations &middot; Campaign concepts &middot; Visual communication
+              <p class="type-body leading-[1.85]">
+                Collaborated with multidisciplinary teams to develop cohesive concepts and deliver campaign and digital experience materials.
               </p>
+              <div class="space-y-3 pt-2">
+                <span class="type-meta uppercase text-slate-500 block tracking-widest">Key Work</span>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Branding Assets</span>
+                  <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Digital Illustrations</span>
+                  <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Campaign Concepts</span>
+                  <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Visual Communication</span>
+                </div>
+              </div>
             </div>
           </article>
 
           <!-- 04. Ashva -->
-          <article class="relative space-y-4">
-            <span class="absolute -left-[29px] sm:-left-[45px] top-1.5 w-2.5 h-2.5 rounded-full bg-slate-700 ring-4 ring-[#F0F7FD]" aria-hidden="true"></span>
+          <article class="relative space-y-6">
+            <span class="absolute -left-[33px] sm:-left-[53px] top-2 w-2.5 h-2.5 rounded-full bg-slate-700 ring-4 ring-[#F0F7FD]" aria-hidden="true"></span>
 
-            <div class="space-y-1">
-              <span class="type-meta uppercase text-[#5B3CC4] block">04</span>
+            <header class="space-y-2">
+              <span class="type-meta uppercase text-[#5B3CC4] block tracking-widest">04</span>
               <h3 class="type-section text-slate-900">Ashva</h3>
-              <p class="type-subheading text-slate-800">UI/UX &amp; Graphic Designer</p>
-            </div>
+              <p class="type-subheading text-slate-700 pt-0.5">UI/UX &amp; Graphic Designer</p>
+            </header>
 
-            <div class="max-w-3xl space-y-3">
-              <p class="type-body">
-                Worked on digital products and visual communication for healthcare and physiotherapy-related experiences. Designed mobile and tablet applications for physiotherapists and healthcare professionals, along with rehabilitation game interfaces for elderly patients. Also contributed to responsive websites and supporting graphic design materials for marketing and exhibitions.
+            <div class="max-w-[65ch] space-y-5">
+              <p class="type-body leading-[1.85]">
+                Worked on digital products and visual communication for healthcare and physiotherapy experiences, designing mobile and tablet apps for clinicians alongside rehabilitation game interfaces for elderly patients.
               </p>
-              <p class="type-meta uppercase text-slate-500">
-                Key Work: Healthcare UI/UX &middot; Mobile and tablet applications &middot; Rehabilitation game interfaces &middot; Responsive websites &middot; Brochures &middot; Exhibition standees &middot; Merchandise
+              <p class="type-body leading-[1.85]">
+                Also contributed to responsive websites and supporting print and exhibition design collateral for marketing, clinics, and trade events.
               </p>
+              <div class="space-y-3 pt-2">
+                <span class="type-meta uppercase text-slate-500 block tracking-widest">Key Work</span>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Healthcare UI/UX</span>
+                  <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Mobile &amp; Tablet Apps</span>
+                  <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Rehab Game Interfaces</span>
+                  <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Responsive Websites</span>
+                  <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Brochures</span>
+                  <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Exhibition Standees</span>
+                  <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Merchandise</span>
+                </div>
+              </div>
             </div>
           </article>
 
           <!-- 05. Believe Pte Ltd -->
-          <article class="relative space-y-4">
-            <span class="absolute -left-[29px] sm:-left-[45px] top-1.5 w-2.5 h-2.5 rounded-full bg-slate-600 ring-4 ring-[#F0F7FD]" aria-hidden="true"></span>
+          <article class="relative space-y-6">
+            <span class="absolute -left-[33px] sm:-left-[53px] top-2 w-2.5 h-2.5 rounded-full bg-slate-600 ring-4 ring-[#F0F7FD]" aria-hidden="true"></span>
 
-            <div class="space-y-1">
-              <span class="type-meta uppercase text-[#5B3CC4] block">05</span>
+            <header class="space-y-2">
+              <span class="type-meta uppercase text-[#5B3CC4] block tracking-widest">05</span>
               <h3 class="type-section text-slate-900">Believe Pte Ltd</h3>
-              <p class="type-subheading text-slate-800">Creative Designer</p>
-            </div>
+              <p class="type-subheading text-slate-700 pt-0.5">Creative Designer</p>
+            </header>
 
-            <div class="max-w-3xl space-y-3">
-              <p class="type-body">
-                Worked on digital marketing and creative communication, designing landing pages, social media creatives, digital advertisements and campaign assets. Contributed to maintaining a consistent visual language across marketing materials.
+            <div class="max-w-[65ch] space-y-5">
+              <p class="type-body leading-[1.85]">
+                Worked on digital marketing and creative communication, designing landing pages, social media creatives, digital advertisements, and campaign assets.
               </p>
-              <p class="type-meta uppercase text-slate-500">
-                Key Work: Landing page design &middot; Social media creatives &middot; Digital advertisements &middot; Campaign design
+              <p class="type-body leading-[1.85]">
+                Maintained a consistent visual language across marketing materials and multi-channel campaign touchpoints.
               </p>
+              <div class="space-y-3 pt-2">
+                <span class="type-meta uppercase text-slate-500 block tracking-widest">Key Work</span>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Landing Page Design</span>
+                  <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Social Media Creatives</span>
+                  <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Digital Advertisements</span>
+                  <span class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/80 text-slate-700 border border-[#D4E4F2]">Campaign Design</span>
+                </div>
+              </div>
             </div>
           </article>
 
           <!-- 06. Earlier Roles & Internships -->
-          <article class="relative space-y-5">
-            <span class="absolute -left-[29px] sm:-left-[45px] top-1.5 w-2.5 h-2.5 rounded-full bg-slate-400 ring-4 ring-[#F0F7FD]" aria-hidden="true"></span>
+          <article class="relative space-y-6">
+            <span class="absolute -left-[33px] sm:-left-[53px] top-2 w-2.5 h-2.5 rounded-full bg-slate-400 ring-4 ring-[#F0F7FD]" aria-hidden="true"></span>
 
-            <div class="space-y-1">
-              <span class="type-meta uppercase text-[#5B3CC4] block">06 / Earlier Experience</span>
+            <header class="space-y-2">
+              <span class="type-meta uppercase text-[#5B3CC4] block tracking-widest">06 / Earlier Experience</span>
               <h3 class="type-section text-slate-900">Earlier Roles &amp; Internships</h3>
-            </div>
+            </header>
 
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-3xl pt-1">
-              <div class="space-y-1 pl-4 border-l-2 border-[#D4E4F2]">
-                <h4 class="type-subheading text-slate-900">Soul &amp; Science Consultancy</h4>
-                <p class="type-desc text-slate-700">Visual Artist</p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 max-w-3xl pt-2">
+              <div class="space-y-2 pl-5 py-1 border-l-2 border-[#D4E4F2]">
+                <h4 class="type-subheading text-slate-900 leading-snug">Soul &amp; Science Consultancy</h4>
+                <p class="type-desc text-slate-600 leading-relaxed">Visual Artist</p>
               </div>
 
-              <div class="space-y-1 pl-4 border-l-2 border-[#D4E4F2]">
-                <h4 class="type-subheading text-slate-900">Swift Media Labs</h4>
-                <p class="type-desc text-slate-700">Graphic Designer</p>
+              <div class="space-y-2 pl-5 py-1 border-l-2 border-[#D4E4F2]">
+                <h4 class="type-subheading text-slate-900 leading-snug">Swift Media Labs</h4>
+                <p class="type-desc text-slate-600 leading-relaxed">Graphic Designer</p>
               </div>
 
-              <div class="space-y-1 pl-4 border-l-2 border-[#D4E4F2]">
-                <h4 class="type-subheading text-slate-900">Internships</h4>
-                <p class="type-desc text-slate-700">Vivi5 Studios and Dentsu Webchutney</p>
+              <div class="space-y-2 pl-5 py-1 border-l-2 border-[#D4E4F2]">
+                <h4 class="type-subheading text-slate-900 leading-snug">Internships</h4>
+                <p class="type-desc text-slate-600 leading-relaxed">Vivi5 Studios and Dentsu Webchutney</p>
               </div>
             </div>
           </article>
@@ -1083,7 +1160,7 @@
             class="inline-flex items-center align-middle mx-1.5 rounded-full overflow-hidden border border-[#D4E4F2] shadow-sm -rotate-3 bg-white/90"
             style="width: 1.65em; height: 0.84em;"
           >
-            <img id="hero-pill-img-1" src="assets/projects/home/hero-pill-1.jpg" alt="Rainbow gradient" decoding="async" onerror="handlePortfolioImgError(this)" class="w-full h-full object-cover" />
+            <img id="hero-pill-img-1" src="assets/projects/home/hero-pill-1.jpg" alt="Rainbow gradient" fetchpriority="high" decoding="async" onerror="handlePortfolioImgError(this)" class="w-full h-full object-cover" />
           </span>
 
           <span class="font-bold text-slate-900">things&nbsp;creative,</span>
@@ -1115,7 +1192,7 @@
             class="inline-flex items-center align-middle mx-1.5 rounded-full overflow-hidden border border-[#D4E4F2] shadow-sm rotate-2 bg-white/90"
             style="width: 1.65em; height: 0.84em;"
           >
-            <img id="hero-pill-img-2" src="assets/projects/home/hero-pill-2.jpg" alt="Cosmic galaxy nebula" decoding="async" onerror="handlePortfolioImgError(this)" class="w-full h-full object-cover" />
+            <img id="hero-pill-img-2" src="assets/projects/home/hero-pill-2.jpg" alt="Cosmic galaxy nebula" fetchpriority="high" decoding="async" onerror="handlePortfolioImgError(this)" class="w-full h-full object-cover" />
           </span>
 
           <span class="italic text-slate-800">into thoughtful&nbsp;visuals,</span>
@@ -1131,7 +1208,7 @@
             class="inline-flex items-center align-middle mx-1.5 rounded-full overflow-hidden border border-[#D4E4F2] shadow-sm -rotate-2 bg-white/90"
             style="width: 1.75em; height: 0.84em;"
           >
-            <img id="hero-pill-img-3" src="assets/projects/home/hero-pill-3.jpg" alt="Blue sky with soft clouds" decoding="async" onerror="handlePortfolioImgError(this)" class="w-full h-full object-cover" />
+            <img id="hero-pill-img-3" src="assets/projects/home/hero-pill-3.jpg" alt="Blue sky with soft clouds" fetchpriority="high" decoding="async" onerror="handlePortfolioImgError(this)" class="w-full h-full object-cover" />
           </span>
 
           <span class="font-bold text-slate-900">experiences and&nbsp;identities.</span>
@@ -1959,7 +2036,7 @@
         domain: 'Packaging Redesign · Visual Communication',
         summary: 'A packaging redesign project focused on developing a distinctive and cohesive packaging presentation through visual language, layout, typography, colour, composition and product presentation.',
         tags: ['Packaging Design', 'Packaging Redesign', 'Visual Communication'],
-        img: 'assets/projects/aaptam/1796745275053-33486d-untitled-design-3.png',
+        img: 'assets/projects/aaptam/1796745275053-33486d-untitled-design-3.jpg',
         featured: false,
         metaBadges: ['Packaging Design · Packaging Redesign', 'Visual Communication'],
         overviewParagraphs: [
@@ -3184,7 +3261,7 @@
             ondragleave="handleSlotDragLeave(event, this)"
             ondrop="handleSlotDrop(event, this, '${projectId}', '${slotKey}')"
           >
-            <img src="${uploadedUrl}" alt="${escapeHtml(alt)}" decoding="async" onerror="handlePortfolioImgError(this)" class="${contain ? 'w-full h-full object-contain p-2 sm:p-3' : 'w-full h-full object-cover'}" />
+            <img src="${uploadedUrl}" alt="${escapeHtml(alt)}" loading="lazy" decoding="async" onerror="handlePortfolioImgError(this)" class="${contain ? 'w-full h-full object-contain p-2 sm:p-3' : 'w-full h-full object-cover'}" />
             <div class="edit-only slot-hover-controls absolute inset-0 bg-slate-900/50 backdrop-blur-[2px] flex flex-col items-center justify-center gap-3 p-4 text-center">
               <div class="flex flex-wrap items-center justify-center gap-2">
                 <button type="button" onclick="triggerSlotFilePicker('${projectId}', '${slotKey}', event)" class="type-meta uppercase px-4 py-2 rounded-full bg-white text-slate-900 hover:bg-[#5B3CC4] hover:text-white transition-colors inline-flex items-center gap-1.5 shadow">
